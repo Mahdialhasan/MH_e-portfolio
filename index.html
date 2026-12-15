@@ -329,23 +329,36 @@ html{scroll-behavior:auto}
 .js .rv,.js .cv{opacity:1;transform:none}.pl img{transform:none}.fp,.fq{opacity:.85}
 }
 
-/* ===== READER (theme reports + project blogs) ===== */
-.open-r{cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.open-r:hover{transform:translateY(-6px);box-shadow:0 22px 40px -22px rgba(15,76,129,.55)}
-.more{display:inline-block;margin-top:10px;font:600 13px Inter,system-ui,sans-serif;color:#fff;background:var(--acc2);border:0;border-radius:999px;padding:8px 16px;cursor:pointer}
-.reader{position:fixed;inset:0;z-index:250;background:#f6f9fc;overflow-y:auto;display:none}
-.reader.open{display:block}
-.rclose{position:fixed;top:14px;right:18px;z-index:2;border:0;border-radius:999px;padding:9px 16px;background:var(--ink);color:#fff;cursor:pointer}
-.rhero{height:min(46vh,380px);position:relative;display:flex;align-items:flex-end;background:#0f4c81 center/cover}
-.rhero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,30,55,.88),rgba(8,30,55,.15))}
-.rhero h1{position:relative;width:100%;max-width:820px;margin:0 auto;padding:24px 18px;color:#fff;font:700 clamp(24px,4vw,38px)/1.2 Georgia,serif}
-.art{max-width:820px;margin:0 auto;padding:30px 18px 70px;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
-.art h1,.art h2,.art h3{color:var(--ink);font-family:Georgia,serif;line-height:1.3;margin:28px 0 8px}
-.art p{margin:0 0 14px}.art ul,.art ol{margin:0 0 14px 22px}
-.art img{max-width:100%;height:auto;border-radius:12px}
-.art table{display:block;overflow-x:auto;border-collapse:collapse;margin:16px 0}.art td,.art th{border:1px solid var(--line);padding:6px 10px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
-.gal img{width:100%;height:190px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.sec>h2::after{content:"";display:block;width:54px;height:4px;border-radius:4px;margin-top:6px;background:linear-gradient(90deg,#0f4c81,#7cc0f0)}
+.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tile{position:relative;height:300px;border-radius:22px;overflow:hidden;cursor:pointer;color:#fff;box-shadow:0 18px 36px -24px #0f172a}
+.tile .rm{position:absolute;inset:0;height:100%}
+.tile .tx{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:22px;background:linear-gradient(to top,rgba(8,28,52,.94) 15%,rgba(8,28,52,.05) 75%)}
+.tile h4{font:700 22px/1.25 Georgia,serif;color:#fff}.tile p{margin:6px 0 12px;color:#e6eef8}
+.more{border:0;border-radius:999px;padding:8px 18px;font:600 13px Inter,system-ui,sans-serif;background:#fff;color:#0f4c81;cursor:pointer}
+.pws{display:grid;gap:22px}
+.pw{display:grid;grid-template-columns:1.05fr 1fr;padding:0;overflow:hidden;cursor:pointer}
+.pw:nth-child(even) .rm{order:2}
+.pw .rm{height:100%;min-height:270px;background:#fff}.pw .rm img{object-fit:contain}.pw .rm::after{display:none}
+.pw .pb{padding:26px}.pw h4{font:700 20px/1.35 Georgia,serif;color:var(--ink);margin:10px 0}
+.pw .more{background:var(--acc2);color:#fff;margin-top:14px}
+.tile,.pw{transition:transform .3s var(--ease),box-shadow .3s var(--ease)}.tile:hover,.pw:hover{transform:translateY(-5px);box-shadow:0 26px 44px -26px #0f4c81}
+.fund{display:inline-block;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;background:#e0eefb;color:#0f4c81}
+.reader{position:fixed;inset:0;z-index:250;background:#fff;overflow-y:auto;display:none}.reader.open{display:block}
+.rclose{position:fixed;top:14px;right:18px;border:0;border-radius:999px;padding:9px 16px;background:var(--ink);color:#fff;cursor:pointer}
+.art{max-width:860px;margin:0 auto;padding:70px 18px;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+.art h1{font:700 clamp(26px,4vw,40px)/1.2 Georgia,serif;color:var(--ink)}
+.art h2,.art h3{font-family:Georgia,serif;color:var(--ink);margin:30px 0 8px}
+.art p,.art ul,.art ol{margin-bottom:14px}.art ul,.art ol{padding-left:22px}
+.art .role{color:var(--mut);margin:6px 0 22px}
+.art figure{margin:24px 0;text-align:center}.art img{max-width:100%;height:auto;max-height:620px}
+.art figcaption{font-size:13px;font-style:italic;color:var(--mut)}
+.art table{display:block;overflow-x:auto;border-collapse:collapse}.art td,.art th{border:1px solid var(--line);padding:6px 10px}
+.act2{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:30px 0}
+.act2 a,.act2 span{border-radius:999px;padding:9px 18px;border:1px solid var(--acc2);font-weight:600;font-size:14px}
+.act2 span{border-style:dashed;color:var(--mut)}
+.pn{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:760px){.tg,.pw{grid-template-columns:1fr}.pw:nth-child(even) .rm{order:0}.pw .rm{min-height:210px;height:210px}}
 </style>
 </head>
 <body>
@@ -372,7 +385,7 @@ html{scroll-behavior:auto}
 </div>
 <div class="hin">
 <div class="who">
-<div class="pf"><img src="Profile_pic.jpeg" alt="Mehedi Hasan"></div>
+<div class="pf"><img src="Portfolio%20pic.jpeg" alt="Mehedi Hasan"></div>
 <div>
 <h1>Mehedi Hasan</h1>
 <div class="role">MSc Student &amp; Researcher</div>
@@ -413,12 +426,11 @@ html{scroll-behavior:auto}
 </section>
 <section class="sec rv" id="themes">
 <h2>Research themes</h2>
-<div class="pstrip" data-dir="right" data-imgs="Flood_Hazard.jpg|LS_Hazard.webp|Cyclone_Hazard.jpg|Drought_Hazard.jfif|Earthquake_Hazard.jpg|GeoAI &amp; Machine Learning_1.jfif|GeoAI &amp; Machine Learning_2.jfif|GeoAI &amp; Machine Learning_3.jfif|GeoAI &amp; Machine Learning_4.jfif|GeoAI &amp; Machine Learning_5.jfif|GeoAI &amp; Machine Learning_6.jfif|Climate Resilience_1.png|Climate Resilience_2.jfif|Climate Resilience_3.jfif|Climate Resilience_4.jfif|Climate Resilience_5.jfif|Hydrological Modeling_1.jfif|Hydrological Modeling_2.jfif|Hydrological Modeling_3.jfif|Hydrological Modeling_4.jfif"></div>
-<div class="grid">
-<div class="card hv rt open-r" data-r="flood"><div class="rm" data-imgs="Flood_Hazard.jpg|LS_Hazard.webp|Cyclone_Hazard.jpg|Drought_Hazard.jfif|Earthquake_Hazard.jpg"></div><div class="rb"><div class="ico"><i class="fa-solid fa-water"></i></div><h4>Flood &amp; Hazard Risk</h4><p class="d">Multi-hazard risk assessment and spatial susceptibility modeling in coastal and riverine frontiers.</p><button type="button" class="more">Read report</button></div></div>
-<div class="card hv rt open-r" data-r="geoai"><div class="rm" data-imgs="GeoAI &amp; Machine Learning_1.jfif|GeoAI &amp; Machine Learning_2.jfif|GeoAI &amp; Machine Learning_3.jfif|GeoAI &amp; Machine Learning_4.jfif|GeoAI &amp; Machine Learning_5.jfif|GeoAI &amp; Machine Learning_6.jfif"></div><div class="rb"><div class="ico"><i class="fa-solid fa-brain"></i></div><h4>GeoAI &amp; Machine Learning</h4><p class="d">Applying ensemble ML and deep learning frameworks for environmental vulnerability and groundwater zoning.</p><button type="button" class="more">Read report</button></div></div>
-<div class="card hv rt open-r" data-r="climate"><div class="rm" data-imgs="Climate Resilience_1.png|Climate Resilience_2.jfif|Climate Resilience_3.jfif|Climate Resilience_4.jfif|Climate Resilience_5.jfif"></div><div class="rb"><div class="ico"><i class="fa-solid fa-temperature-half"></i></div><h4>Climate Resilience</h4><p class="d">Analyzing urban thermal comfort, land surface temperature, and wetland change dynamics.</p><button type="button" class="more">Read report</button></div></div>
-<div class="card hv rt open-r" data-r="hydro"><div class="rm" data-imgs="Hydrological Modeling_1.jfif|Hydrological Modeling_2.jfif|Hydrological Modeling_3.jfif|Hydrological Modeling_4.jfif"></div><div class="rb"><div class="ico"><i class="fa-solid fa-droplet"></i></div><h4>Hydrological Modeling</h4><p class="d">Spatial MCDA, HEC-RAS modeling, and integrated geospatial frameworks for flash flood risks.</p><button type="button" class="more">Read report</button></div></div>
+<div class="tg">
+<div class="tile" data-r="flood"><div class="rm" data-imgs="Flood_Hazard.jpg|LS_Hazard.webp|Cyclone_Hazard.jpg|Drought_Hazard.jfif|Earthquake_Hazard.jpg"></div><div class="tx"><h4>Flood & Hazard Risk</h4><p>Where hazards may strike, and who is exposed.</p><button type="button" class="more">Read report</button></div></div>
+<div class="tile" data-r="geoai"><div class="rm" data-imgs="GeoAI &amp; Machine Learning_1.jfif|GeoAI &amp; Machine Learning_2.jfif|GeoAI &amp; Machine Learning_3.jfif|GeoAI &amp; Machine Learning_4.jfif|GeoAI &amp; Machine Learning_5.jfif|GeoAI &amp; Machine Learning_6.jfif"></div><div class="tx"><h4>GeoAI & Machine Learning</h4><p>Finding spatial patterns that manual mapping misses.</p><button type="button" class="more">Read report</button></div></div>
+<div class="tile" data-r="climate"><div class="rm" data-imgs="Climate Resilience_1.png|Climate Resilience_2.jfif|Climate Resilience_3.jfif|Climate Resilience_4.jfif|Climate Resilience_5.jfif"></div><div class="tx"><h4>Climate Resilience</h4><p>Heat, wetlands and livelihoods under a changing climate.</p><button type="button" class="more">Read report</button></div></div>
+<div class="tile" data-r="hydro"><div class="rm" data-imgs="Hydrological Modeling_1.jfif|Hydrological Modeling_2.jfif|Hydrological Modeling_3.jfif|Hydrological Modeling_4.jfif"></div><div class="tx"><h4>Hydrological Modeling</h4><p>How water moves, floods and drains.</p><button type="button" class="more">Read report</button></div></div>
 </div>
 </section>
 <section class="sec rv" id="education">
@@ -440,51 +452,11 @@ html{scroll-behavior:auto}
 </section>
 <section class="sec rv" id="projects">
 <h2>Projects</h2>
-<div class="pstrip" id="pstrip" data-dir="left" data-imgs="Land_1.jpg|Land_2.jpg|Land__3.jpg|Land__4.jpg|Land__5.jpg|Land__6.jpg|Pirojpur_Road_Network_Map.jpg|Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg|Pirojpur_Integrated_Drainage_and_Urban_Features.jpg|Pirojpur_Road_and_Roadside_Drainage.jpg|Task1_Map_final_TA.png|Task2_Aspect_TA.png|Task2_Slope_Aspect_map_TA.png|Task2_Slope_histogram_TA.png|Task3_Histograms_per_zone_TA.png|Figure_06_Zones_and_Mean_Slope_TA.png|Task_01_NA.jpg|Task_02_Map_NA.jpg|Task_03_NA.jpg|Task_04_NA.jpg"></div>
-<div class="pjs">
-<article class="card hv pj" id="proj-1">
-<span class="num">01</span>
-<div class="rm" data-imgs="Land_1.jpg|Land_2.jpg|Land__3.jpg|Land__4.jpg|Land__5.jpg|Land__6.jpg"></div>
-<div class="pb">
-<div class="pt"><span class="tag bl">Institutional Project</span></div>
-<h4>Mouza and Plot-Based Digital Cadastral Mapping and Land Zoning Project</h4>
-<dl class="kv">
-<dt>Funded by</dt><dd>Ministry of Land, Government of Bangladesh</dd>
-<dt>Organization</dt><dd><a href="https://www.iwmbd.org/" target="_blank" rel="noopener">Institute of Water Modelling (IWM)</a></dd>
-<dt>My role</dt><dd>GIS Analyst, ICT, GIS &amp; Remote Sensing Division</dd>
-</dl>
-<p class="d">Mouza- and plot-level digital cadastral mapping and land zoning at national scale, with the project available online through its public web portal.</p>
-<a class="b2" href="https://map.land.gov.bd/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Visit project website ↗</a>
-</div>
-</article>
-<article class="card hv pj open-r" id="proj-2" data-r="pj">
-<span class="num">02</span>
-<div class="rm" data-imgs="Pirojpur_Road_Network_Map.jpg|Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg|Pirojpur_Integrated_Drainage_and_Urban_Features.jpg|Pirojpur_Road_and_Roadside_Drainage.jpg"></div>
-<div class="pb">
-<div class="pt"><span class="tag ok">Completed</span><span class="tag gr">Freelance</span></div>
-<h4>Integrated Drainage Infrastructure Planning for Groundwater Recharge and Stormwater Management in Pirojpur Pourashava</h4>
-<dl class="kv">
-<dt>Funded by</dt><dd>Government of Bangladesh</dd>
-<dt>Responsible institution</dt><dd>Urban Development Directorate (UDD), Bangladesh</dd>
-<dt>My role</dt><dd>Freelancer</dd>
-<dt>Web</dt><dd class="mu">Not yet published online</dd>
-</dl>
-<p class="d">Integrated drainage planning for Pirojpur Pourashava, covering the road network, roadside drainage, drainage pits and waterbody boundaries to support groundwater recharge and stormwater management.</p>
-<button type="button" class="more">Read the feature story</button>
-</div>
-</article>
-<article class="card hv pj open-r" id="proj-3" data-r="ta">
-<span class="num">03</span>
-<div class="rm" data-imgs="Task1_Map_final_TA.png|Task2_Aspect_TA.png|Task2_Slope_Aspect_map_TA.png|Task2_Slope_histogram_TA.png|Task3_Histograms_per_zone_TA.png|Figure_06_Zones_and_Mean_Slope_TA.png"></div>
-<div class="pb"><div class="pt"><span class="tag bl">Spatial Analysis</span></div>
-<h4>Terrain Analysis</h4><p class="d">Slope and aspect mapping, with slope distributions and zone-wise mean slope.</p><button type="button" class="more">Read the project story</button></div>
-</article>
-<article class="card hv pj open-r" id="proj-4" data-r="na">
-<span class="num">04</span>
-<div class="rm" data-imgs="Task_01_NA.jpg|Task_02_Map_NA.jpg|Task_03_NA.jpg|Task_04_NA.jpg"></div>
-<div class="pb"><div class="pt"><span class="tag bl">Spatial Analysis</span></div>
-<h4>Network Analysis</h4><p class="d">GIS network analysis presented through a sequence of task maps and results.</p><button type="button" class="more">Read the project story</button></div>
-</article>
+<div class="pws">
+<article class="card pw" id="proj-1" data-r="p1"><div class="rm" data-imgs="Land_1.jpg|Land_2.jpg|Land__3.jpg|Land__4.jpg|Land__5.jpg|Land__6.jpg"></div><div class="pb"><span class="fund">Funded by the Ministry of Land, via IWM</span><h4>Mouza and Plot-Based Digital Cadastral Mapping and Land Zoning Project</h4><p>Mouza- and plot-level digital cadastral mapping and land zoning at national scale, available through a public web portal.</p><button type="button" class="more">View project</button></div></article>
+<article class="card pw" id="proj-2" data-r="p2"><div class="rm" data-imgs="Pirojpur_Integrated_Drainage_and_Urban_Features.jpg|Pirojpur_Road_Network_Map.jpg|Pirojpur_Road_and_Roadside_Drainage.jpg|Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg"></div><div class="pb"><span class="fund">Funded by the Government of Bangladesh, via UDD</span><h4>Integrated Drainage Infrastructure Planning for Groundwater Recharge and Stormwater Management in Pirojpur Pourashava</h4><p>An integrated drainage plan that treats rainwater as a resource: carry away the excess safely and keep as much as possible to refill groundwater.</p><button type="button" class="more">View project</button></div></article>
+<article class="card pw" id="proj-3" data-r="ta"><div class="rm" data-imgs="Task1_Map_final_TA.png|Task2_Aspect_TA.png|Task2_Slope_Aspect_map_TA.png|Task2_Slope_histogram_TA.png|Task3_Histograms_per_zone_TA.png|Figure_06_Zones_and_Mean_Slope_TA.png"></div><div class="pb"><span class="fund">Unpaid project</span><h4>Terrain Analysis</h4><p>A study of the shape of the land through slope, aspect and zone-wise statistics.</p><button type="button" class="more">View project</button></div></article>
+<article class="card pw" id="proj-4" data-r="na"><div class="rm" data-imgs="Task_01_NA.jpg|Task_02_Map_NA.jpg|Task_03_NA.jpg|Task_04_NA.jpg"></div><div class="pb"><span class="fund">Unpaid project</span><h4>Network Analysis</h4><p>A GIS study of how places are connected through a network.</p><button type="button" class="more">View project</button></div></article>
 </div>
 </section>
 <section class="sec rv" id="publications">
@@ -737,7 +709,7 @@ tag(document.querySelectorAll(".mentor"),"zoom",0);
 (function(){
 function mk(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 var DD={
- projects:[{t:"Project 1",s:"Digital Cadastral Mapping & Land Zoning",to:"proj-1"},{t:"Project 2",s:"Pirojpur Drainage Infrastructure Planning",to:"proj-2"}],
+ projects:[{t:"Project 1",s:"Digital Cadastral Mapping & Land Zoning",to:"proj-1"},{t:"Project 2",s:"Pirojpur Drainage Infrastructure Planning",to:"proj-2"},{t:"Project 3",s:"Terrain Analysis",to:"proj-3"},{t:"Project 4",s:"Network Analysis",to:"proj-4"}],
  education:[{t:"MSc Professional",s:"Applied Geoinformatics",to:"edu-1"},{t:"MSc General",s:"Geography and Environment",to:"edu-2"},{t:"BSc",s:"Geography and Environment",to:"edu-3"}],
  experience:[{t:"GIS Analyst",s:"Institute of Water Modelling (IWM)",to:"exp-1"},{t:"Research Assistant",s:"OKUP",to:"exp-2"},{t:"GIS Operator",s:"GeoMark Limited",to:"exp-3"},{t:"Research Assistant",s:"Jagannath University",to:"exp-4"}],
  publications:[
@@ -861,56 +833,33 @@ function closeModal(){m.classList.remove("open");m.setAttribute("aria-hidden","t
 m.addEventListener("click",function(e){if(e.target===m)closeModal()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal()});
 </script>
-<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rtitle">
-<button type="button" class="rclose" id="rclose">&times; Close</button>
-<div class="rhero" id="rhero"><h1 id="rtitle"></h1></div>
-<article class="art" id="art"></article>
-</div>
+<div class="reader" id="reader" role="dialog" aria-modal="true"><button type="button" class="rclose" id="rclose">&times; Close</button><article class="art" id="art"></article></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
 <script>
 (function(){
-function seq(p,n,e){var a=[];for(var i=1;i<=n;i++)a.push(p+i+e);return a}
-function theme(t,imgs,why,risk,how){return{t:t,imgs:imgs,h:"<h2>Why it matters</h2><p>"+why+"</p><h2>How serious it is</h2><p>"+risk+"</p><h2>How I work</h2><ol><li>"+how.join("</li><li>")+"</li></ol>"}}
-var R={
-flood:theme("Flood & Hazard Risk",["Flood_Hazard.jpg","LS_Hazard.webp","Cyclone_Hazard.jpg","Drought_Hazard.jfif","Earthquake_Hazard.jpg"],
-"Knowing where hazards are likely to strike, and who is exposed, helps planners decide where to protect, where to build and where to send help first.",
-"Floods, cyclones, landslides, droughts and earthquakes can cost lives, destroy homes and crops, and set back livelihoods for years. In coastal and riverine Bangladesh several of these can hit the same communities.",
-["Collect satellite imagery, terrain, hydro-climatic and socio-economic data.","Prepare factor layers and a hazard inventory in GIS.","Model susceptibility with machine learning or spatial MCDM.","Validate the results and map risk for decision makers."]),
-geoai:theme("GeoAI & Machine Learning",seq("GeoAI & Machine Learning_",6,".jfif"),
-"Machine learning can find patterns across many spatial variables at once, which supports faster and more consistent mapping of hazards and land change.",
-"A model that is poorly validated can mark a dangerous place as safe. That is why data quality, validation and honest reporting of uncertainty matter as much as accuracy.",
-["Build training samples from verified observations.","Screen the predictor variables.","Train and compare ensemble models in Python.","Test on unseen data and interpret which factors drive the result."]),
-climate:theme("Climate Resilience",["Climate Resilience_1.png"].concat([2,3,4,5].map(function(i){return"Climate Resilience_"+i+".jfif"})),
-"Resilience work shows how places are changing and where people and ecosystems need support to cope.",
-"Rising urban heat, shrinking wetlands and climate-driven migration affect health, income and food security, often hitting the most vulnerable hardest.",
-["Gather multi-date satellite images.","Derive land surface temperature and land cover.","Detect change over time, including wetlands.","Link the changes to livelihoods and planning needs."]),
-hydro:theme("Hydrological Modeling",seq("Hydrological Modeling_",4,".jfif"),
-"Modeling how water moves across a landscape supports drainage design, flood preparedness and water management.",
-"Flash floods can arrive with very little warning, and waterlogging can disrupt towns and farmland long after the rain stops.",
-["Prepare elevation, rainfall and river data.","Delineate drainage and catchments.","Simulate flow with HEC-RAS or assess risk with spatial MCDA.","Compare results with observations and map the affected areas."]),
-pj:{t:"Planning drainage for Pirojpur Pourashava",imgs:["Pirojpur_Integrated_Drainage_and_Urban_Features.jpg","Pirojpur_Road_Network_Map.jpg","Pirojpur_Road_and_Roadside_Drainage.jpg","Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg"],h:"<p>A Government of Bangladesh funded project under the Urban Development Directorate (UDD), where I worked as a freelancer.</p><h2>Aim</h2><p>To plan integrated drainage infrastructure that manages stormwater and supports groundwater recharge.</p><h2>How it was built</h2><ol><li>Mapping the road network.</li><li>Mapping drainage along the roads.</li><li>Locating drainage pits and waterbody boundaries.</li><li>Combining these layers with urban features into one planning picture.</li></ol><h2>Outputs</h2><p>Maps of the road network, roadside drainage, drainage pits with waterbody boundaries, and integrated drainage with urban features.</p>"},
-ta:{t:"Terrain Analysis",doc:"MSA_Terrain_Analysis-v2.docx",imgs:"Task1_Map_final_TA.png|Task2_Aspect_TA.png|Task2_Slope_Aspect_map_TA.png|Task2_Slope_histogram_TA.png|Task3_Histograms_per_zone_TA.png|Figure_06_Zones_and_Mean_Slope_TA.png".split("|")},
-na:{t:"Network Analysis",doc:"MSA_Network_Analysis.docx",imgs:"Task_01_NA.jpg|Task_02_Map_NA.jpg|Task_03_NA.jpg|Task_04_NA.jpg".split("|")}
-};
-var box=document.getElementById("reader"),art=document.getElementById("art"),pushed=false,last;
-function gallery(a){return'<h2>Maps and figures</h2><div class="gal">'+a.map(function(f){var u=encodeURI(f);return'<a href="'+u+'" target="_blank"><img loading="lazy" src="'+u+'" alt="'+f.replace(/\.\w+$/,"").replace(/_/g," ")+'"></a>'}).join("")+"</div>"}
+var R={"flood": {"t": "Flood & Hazard Risk", "role": "Research theme report", "imgs": [["Flood_Hazard.jpg", "Flood & Hazard Risk"], ["LS_Hazard.webp", "Flood & Hazard Risk"], ["Cyclone_Hazard.jpg", "Flood & Hazard Risk"], ["Drought_Hazard.jfif", "Flood & Hazard Risk"], ["Earthquake_Hazard.jpg", "Flood & Hazard Risk"]], "h": "<h2>Why it matters</h2><p>Knowing where hazards are likely helps planners decide what to protect, where to build and where to send help first.</p><h2>How serious it is</h2><p>Floods, cyclones, landslides, droughts and earthquakes can take lives, destroy homes and crops, and set livelihoods back for years. In coastal Bangladesh several can hit the same community.</p><h2>How I work</h2><ol><li>Collect satellite, terrain, hydro-climatic and socio-economic data.</li><li>Build factor layers and a hazard inventory in GIS.</li><li>Model susceptibility with machine learning or spatial MCDM.</li><li>Validate and map risk for decision makers.</li></ol>"}, "geoai": {"t": "GeoAI & Machine Learning", "role": "Research theme report", "imgs": [["GeoAI & Machine Learning_1.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_2.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_3.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_4.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_5.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_6.jfif", "GeoAI & Machine Learning"]], "h": "<h2>Why it matters</h2><p>Machine learning weighs many spatial variables at once, making hazard and land change mapping faster and more consistent.</p><h2>How serious it is</h2><p>A poorly validated model can mark a dangerous place as safe, so data quality and honest uncertainty matter as much as accuracy.</p><h2>How I work</h2><ol><li>Prepare verified training samples.</li><li>Screen predictor variables.</li><li>Train and compare models in Python.</li><li>Test on unseen data and explain the drivers.</li></ol>"}, "climate": {"t": "Climate Resilience", "role": "Research theme report", "imgs": [["Climate Resilience_1.png", "Climate Resilience"], ["Climate Resilience_2.jfif", "Climate Resilience"], ["Climate Resilience_3.jfif", "Climate Resilience"], ["Climate Resilience_4.jfif", "Climate Resilience"], ["Climate Resilience_5.jfif", "Climate Resilience"]], "h": "<h2>Why it matters</h2><p>It shows how places are changing and where people and ecosystems need support.</p><h2>How serious it is</h2><p>Urban heat, shrinking wetlands and climate-driven migration affect health, income and food security, hitting vulnerable people hardest.</p><h2>How I work</h2><ol><li>Gather multi-date satellite images.</li><li>Derive land surface temperature and land cover.</li><li>Detect change over time.</li><li>Link change to livelihoods and planning.</li></ol>"}, "hydro": {"t": "Hydrological Modeling", "role": "Research theme report", "imgs": [["Hydrological Modeling_1.jfif", "Hydrological Modeling"], ["Hydrological Modeling_2.jfif", "Hydrological Modeling"], ["Hydrological Modeling_3.jfif", "Hydrological Modeling"], ["Hydrological Modeling_4.jfif", "Hydrological Modeling"]], "h": "<h2>Why it matters</h2><p>Modeling water movement supports drainage design, flood preparedness and water management.</p><h2>How serious it is</h2><p>Flash floods can arrive with little warning, and waterlogging can disrupt towns and farms long after rain stops.</p><h2>How I work</h2><ol><li>Prepare elevation, rainfall and river data.</li><li>Delineate drainage and catchments.</li><li>Simulate with HEC-RAS or assess with spatial MCDA.</li><li>Compare with observations and map affected areas.</li></ol>"}, "p1": {"t": "Mouza and Plot-Based Digital Cadastral Mapping and Land Zoning Project", "role": "GIS Analyst, Institute of Water Modelling (IWM)", "imgs": [["Land_1.jpg", "Land zoning project view"], ["Land_2.jpg", "Land zoning project view"], ["Land__3.jpg", "Land zoning project view"], ["Land__4.jpg", "Land zoning project view"], ["Land__5.jpg", "Land zoning project view"], ["Land__6.jpg", "Land zoning project view"]], "h": "<h2>Project summary</h2><p>Mouza- and plot-level digital cadastral mapping and land zoning at national scale, available through a public web portal.</p><h2>Aim</h2><p>To map land at mouza and plot level and support planned, zone-based land use across Bangladesh.</p><h2>Expected benefits</h2><ul><li>Easier access to plot-level land information.</li><li>Better protection of farmland, wetlands and forests from unplanned conversion.</li><li>A shared spatial basis for development planning.</li></ul><h2>Funding</h2><p>Funded by the Ministry of Land, via IWM</p>", "link": "https://map.land.gov.bd/", "proj": 1}, "p2": {"t": "Integrated Drainage Infrastructure Planning for Groundwater Recharge and Stormwater Management in Pirojpur Pourashava", "role": "Freelancer, Urban Development Directorate (UDD) project", "imgs": [["Pirojpur_Integrated_Drainage_and_Urban_Features.jpg", "Integrated drainage and urban features"], ["Pirojpur_Road_Network_Map.jpg", "Road network"], ["Pirojpur_Road_and_Roadside_Drainage.jpg", "Roads and roadside drainage"], ["Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg", "Drainage pits and waterbody boundaries"]], "h": "<h2>Project summary</h2><p>An integrated drainage plan that treats rainwater as a resource: carry away the excess safely and keep as much as possible to refill groundwater.</p><h2>Aim</h2><p>To manage stormwater and support groundwater recharge in Pirojpur Pourashava.</p><h2>How it was built</h2><ol><li>Map the road network.</li><li>Map drainage along the roads.</li><li>Locate drainage pits and waterbody boundaries.</li><li>Combine the layers with urban features into one plan.</li></ol><h2>Outputs</h2><p>Maps of the road network, roadside drainage, drainage pits with waterbodies, and an integrated drainage picture.</p><h2>Expected real-world benefits, if implemented</h2><ul><li>Rainwater held in pits and ponds can soak in and help recharge groundwater.</li><li>Less waterlogging on roads and around homes during the monsoon.</li><li>Retained water in ponds can help with household, garden and firefighting needs in dry months.</li><li>Less stagnant water, which lowers mosquito breeding and waterborne disease risk.</li><li>Longer road life, and clearer priorities for where to spend drainage budgets.</li><li>Mapped waterbodies are easier to protect from filling and encroachment.</li></ul><h2>Funding</h2><p>Funded by the Government of Bangladesh, via UDD</p>", "link": "", "proj": 1}, "ta": {"t": "Terrain Analysis", "role": "Spatial analysis project", "imgs": [["Task1_Map_final_TA.png", "Terrain map"], ["Task2_Aspect_TA.png", "Aspect"], ["Task2_Slope_Aspect_map_TA.png", "Slope and aspect"], ["Task2_Slope_histogram_TA.png", "Slope histogram"], ["Task3_Histograms_per_zone_TA.png", "Histograms per zone"], ["Figure_06_Zones_and_Mean_Slope_TA.png", "Zones and mean slope"]], "h": "<h2>Project summary</h2><p>A study of the shape of the land through slope, aspect and zone-wise statistics.</p><h2>Aim</h2><p>To describe terrain and compare how slope differs between zones.</p><h2>Outputs</h2><p>Slope and aspect maps, slope histograms and a zone-wise mean slope figure.</p><h2>Practical use</h2><p>Terrain results like these can inform site selection, erosion and landslide screening, and drainage planning.</p><h2>Funding</h2><p>Unpaid project</p>", "link": "", "proj": 1, "doc": "MSA_Terrain_Analysis-v2.docx"}, "na": {"t": "Network Analysis", "role": "Spatial analysis project", "imgs": [["Task_01_NA.jpg", "Task 1"], ["Task_02_Map_NA.jpg", "Task 2 map"], ["Task_03_NA.jpg", "Task 3"], ["Task_04_NA.jpg", "Task 4"]], "h": "<h2>Project summary</h2><p>A GIS study of how places are connected through a network.</p><h2>Aim</h2><p>To analyse connectivity and movement across a network.</p><h2>Outputs</h2><p>A sequence of task maps and results.</p><h2>Practical use</h2><p>Network analysis can support route planning, service coverage and emergency response.</p><h2>Funding</h2><p>Unpaid project</p>", "link": "", "proj": 1, "doc": "MSA_Network_Analysis.docx"}},K=["p1","p2","ta","na"];
+var box=document.getElementById("reader"),art=document.getElementById("art"),depth=0,last;
+function fig(x){return'<figure><img src="'+encodeURI(x[0])+'" alt="'+x[1]+'"><figcaption>Figure: '+x[1]+'. © Mehedi Hasan</figcaption></figure>'}
 function show(){
- var k=location.hash.slice(6),r=location.hash.indexOf("#read-")===0&&R[k];
+ var m=location.hash.match(/^#(read|paper)-(\w+)$/),r=m&&R[m[2]];
  box.classList.toggle("open",!!r);document.body.style.overflow=r?"hidden":"";
- if(!r){if(last)last.focus({preventScroll:true});return}
- document.getElementById("rtitle").textContent=r.t;
- document.getElementById("rhero").style.backgroundImage='url("'+encodeURI(r.imgs[0])+'")';
+ if(!r){depth=0;if(last){last.focus({preventScroll:true});last=null}return}
  box.scrollTop=0;document.getElementById("rclose").focus();
- if(!r.doc){art.innerHTML=r.h+gallery(r.imgs);return}
- art.innerHTML="<p>Loading the report…</p>";
- fetch(r.doc).then(function(x){if(!x.ok)throw 0;return x.arrayBuffer()})
- .then(function(b){return mammoth.convertToHtml({arrayBuffer:b})})
- .then(function(o){if(location.hash==="#read-"+k)art.innerHTML=o.value+gallery(r.imgs)})
- .catch(function(){if(location.hash==="#read-"+k)art.innerHTML="<p>The report could not be loaded here. <a href='"+r.doc+"' download>Download the document</a>.</p>"+gallery(r.imgs)});
+ var k=m[2];
+ if(m[1]==="paper"&&r.doc){
+  art.innerHTML='<p><a href="#read-'+k+'">Back to project</a></p><div id="paper">Loading the paper…</div>';
+  var el=document.getElementById("paper");
+  fetch(r.doc).then(function(x){if(!x.ok)throw 0;return x.arrayBuffer()}).then(function(b){return mammoth.convertToHtml({arrayBuffer:b})})
+  .then(function(o){el.innerHTML=o.value}).catch(function(){el.textContent="The paper could not be loaded. Please try again from the live website."});
+  return}
+ var h='<h1>'+r.t+'</h1><p class="role">'+r.role+'</p>'+fig(r.imgs[0])+r.h+r.imgs.slice(1).map(fig).join("");
+ if(r.proj){var i=K.indexOf(k);
+  h+='<div class="act2">'+(r.link?'<a href="'+r.link+'" target="_blank" rel="noopener">Project view</a>':'<span>Project view: Upcoming…</span>')+(r.doc?'<a href="#paper-'+k+'">Read full paper</a>':'')+'</div><div class="pn"><a href="#read-'+K[(i+3)%4]+'">Previous project</a><a href="#read-'+K[(i+1)%4]+'">Next project</a></div>'}
+ art.innerHTML=h;
 }
-function close(){if(pushed){pushed=false;history.back()}else{history.replaceState(null,"",location.pathname+location.search);show()}}
-document.querySelectorAll("[data-r]").forEach(function(c){c.addEventListener("click",function(e){
- if(e.target.closest("a"))return;last=c.querySelector(".more");pushed=true;location.hash="read-"+c.getAttribute("data-r")})});
+function close(){if(depth){var d=depth;depth=0;history.go(-d)}else{history.replaceState(null,"",location.pathname+location.search);show()}}
+document.querySelectorAll("[data-r]").forEach(function(c){c.addEventListener("click",function(){last=c.querySelector(".more");depth=1;location.hash="read-"+c.getAttribute("data-r")})});
+art.addEventListener("click",function(e){var a=e.target.closest("a");if(a&&/^#(read|paper)-/.test(a.getAttribute("href"))&&depth)depth++});
 document.getElementById("rclose").addEventListener("click",close);
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&box.classList.contains("open"))close()});
 window.addEventListener("hashchange",show);show();
