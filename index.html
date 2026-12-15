@@ -387,6 +387,29 @@ html{scroll-behavior:auto}
 .gen figure{margin:10px 0}
 @media(max-width:760px){.gen{grid-template-columns:1fr}}
 .tile:focus-visible,.pw:focus-visible{outline:3px solid #7cc0f0;outline-offset:3px}
+/* ===== WELCOME AVATAR ===== */
+.hi{position:fixed;left:14px;bottom:14px;z-index:140;display:flex;align-items:flex-end;gap:10px;max-width:calc(100vw - 28px);pointer-events:none}
+.hi[hidden]{display:none}
+.hi>*{pointer-events:auto}
+.hav{flex:none;width:130px;cursor:pointer;animation:hiJump 1.3s var(--ease) .4s backwards}
+.hav svg,.hav img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 12px rgba(15,23,42,.3))}
+.harm{transform-box:view-box;transform-origin:118px 128px;animation:hiWave .55s ease-in-out 1.6s 8 alternate}
+.hav:hover .harm{animation:hiHover .45s ease-in-out infinite alternate}
+.hbub{position:relative;width:350px;max-height:calc(100vh - 110px);overflow-y:auto;margin-bottom:34px;padding:18px 20px 16px;background:rgba(255,255,255,.97);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:20px 20px 20px 4px;box-shadow:0 22px 44px -20px rgba(15,23,42,.55);animation:hiPop .6s var(--ease) 1.5s backwards}
+.hbub h3{font-size:17px;margin:0 26px 8px 0;line-height:1.35}
+.hbub p{font-size:13px;line-height:1.6;margin-bottom:8px}
+.hbub p b{color:var(--ink)}
+.hbub ul{list-style:none;margin:4px 0 10px}
+.hbub li{font-size:12.5px;font-weight:500;color:var(--ink);padding:3px 0}
+.hbub .tag2{font-style:italic;color:var(--acc2)}
+.hl{animation:ctIn .5s var(--ease) backwards;animation-delay:var(--d)}
+.hx{position:absolute;top:8px;right:10px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--mut)}
+.hsay{border:1px solid rgba(23,105,170,.45);background:#fff;color:var(--acc2);border-radius:999px;padding:5px 14px;font:600 12px Inter,system-ui,sans-serif;cursor:pointer}
+@keyframes hiJump{0%{opacity:0;transform:translateY(140px)}35%{opacity:1;transform:translateY(-46px)}55%{transform:translateY(0)}70%{transform:translateY(-20px)}85%{transform:translateY(0)}92%{transform:translateY(-6px)}100%{transform:none}}
+@keyframes hiWave{from{transform:rotate(-12deg)}to{transform:rotate(22deg)}}
+@keyframes hiHover{from{transform:rotate(-12deg)}to{transform:rotate(22deg)}}
+@keyframes hiPop{from{opacity:0;transform:translateY(16px) scale(.85)}to{opacity:1;transform:none}}
+@media(max-width:600px){.hi{left:8px;bottom:8px;flex-direction:column-reverse;align-items:flex-start;gap:4px}.hav{width:86px}.hbub{width:min(330px,calc(100vw - 16px));max-height:calc(100vh - 190px);margin:0;padding:14px 16px 12px}}
 </style>
 </head>
 <body>
@@ -452,7 +475,7 @@ html{scroll-behavior:auto}
 </section>
 <section class="sec rv" id="themes">
 <h2>Research themes</h2>
-<p class="sub">
+<p class="sub">Five questions I keep coming back to. Open any tile for a short report.</p>
 <div class="tg">
 <div class="tile" data-r="flood" tabindex="0" role="button" aria-label="Open report: Hazard, Vulnerability and Risk"><div class="rm" data-imgs="Flood_Hazard.jpg|LS_Hazard.webp|Cyclone_Hazard.jpg|Drought_Hazard.jfif|Earthquake_Hazard.jpg"></div><div class="tx"><h4>Hazard, Vulnerability &amp; Risk</h4><p>Real-time problem solving, damage prediction and early warning for communities in harm's way.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
 <div class="tile" data-r="geoai" tabindex="0" role="button" aria-label="Open report: GeoAI and Machine Learning"><div class="rm" data-imgs="GeoAI &amp; Machine Learning_1.jfif|GeoAI &amp; Machine Learning_2.jfif|GeoAI &amp; Machine Learning_3.jfif|GeoAI &amp; Machine Learning_4.jfif|GeoAI &amp; Machine Learning_5.jfif|GeoAI &amp; Machine Learning_6.jfif"></div><div class="tx"><h4>GeoAI &amp; Machine Learning</h4><p>Teaching models to see the spatial patterns that maps alone can't show.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
@@ -938,6 +961,57 @@ box.addEventListener("scroll",function(){var mx=box.scrollHeight-box.clientHeigh
 document.getElementById("rclose").addEventListener("click",close);
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&box.classList.contains("open"))close()});
 window.addEventListener("hashchange",show);show();
+})();
+</script>
+<div class="hi" id="hi" role="dialog" aria-label="Welcome message" hidden>
+<div class="hav" id="hav" title="Hello!">
+<svg viewBox="0 0 160 200" aria-hidden="true">
+<path d="M28 198c0-46 22-72 52-72s52 26 52 72z" fill="#1769aa"/>
+<path d="M66 128h28l-14 22z" fill="#fff"/>
+<rect x="69" y="104" width="22" height="26" rx="9" fill="#d99f76"/>
+<ellipse cx="45" cy="73" rx="7" ry="10" fill="#e3ad83"/><ellipse cx="115" cy="73" rx="7" ry="10" fill="#e3ad83"/>
+<ellipse cx="80" cy="70" rx="35" ry="42" fill="#eab892"/>
+<path d="M44 70C36 30 60 16 86 19c24 1 38 20 30 51-4-17-8-24-13-28-16 9-38 9-49 2-5 7-8 14-10 26z" fill="#1f2937"/>
+<circle cx="66" cy="71" r="4" fill="#111827"/><circle cx="94" cy="71" r="4" fill="#111827"/>
+<path d="M58 61q8-5 16 0M86 61q8-5 16 0" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<path d="M65 90q15 15 30 0z" fill="#fff" stroke="#8a3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+<g class="harm"><path d="M114 148Q142 138 142 98" fill="none" stroke="#1769aa" stroke-width="18" stroke-linecap="round"/><circle cx="142" cy="84" r="12" fill="#eab892"/><path d="M134 82l-5-15M140 76l-1-18M146 76l4-17M151 82l8-12" stroke="#eab892" stroke-width="5.5" stroke-linecap="round"/></g>
+</svg>
+</div>
+<div class="hbub">
+<button type="button" class="hx" id="hx" aria-label="Close welcome message">&times;</button>
+<h3 class="hl" style="--d:1.8s">Hello! 👋 Welcome to my e-portfolio.</h3>
+<p class="hl" style="--d:2.3s">I'm <b>Mehedi Hasan</b>, an MSc student and researcher in <b>Applied Geoinformatics</b> at the <b>University of Salzburg</b>, Austria.</p>
+<p class="hl" style="--d:2.8s"><b>My research interests</b></p>
+<ul>
+<li class="hl" style="--d:3.1s">🛡️ Risk Assessment (Hazard, Vulnerability &amp; Exposure)</li>
+<li class="hl" style="--d:3.4s">💧 Hydrological Modeling</li>
+<li class="hl" style="--d:3.7s">🤖 GeoAI &amp; Machine Learning</li>
+<li class="hl" style="--d:4s">🌍 Climate Resilience</li>
+<li class="hl" style="--d:4.3s">🏙️ Urbanization &amp; Its Impacts</li>
+</ul>
+<p class="hl tag2" style="--d:4.8s">Mapping risk today, for safer communities tomorrow.</p>
+<button type="button" class="hsay hl" style="--d:5.1s" id="hsay">🔊 Listen</button>
+</div>
+</div>
+<script>
+(function(){
+var box=document.getElementById("hi"),say=document.getElementById("hsay"),syn=window.speechSynthesis;
+if(/^#(read|paper)-/.test(location.hash))return;
+box.hidden=false;
+/* Nijer cartoon: "avatar.png" file ta index.html er pashe rakhle oita dekhabe */
+var im=new Image();im.alt="";
+im.onload=function(){var a=document.getElementById("hav");a.innerHTML="";a.appendChild(im)};
+im.src="avatar.png";
+function close(){if(syn)syn.cancel();box.hidden=true}
+document.getElementById("hx").addEventListener("click",close);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+if(!syn){say.style.display="none";return}
+say.addEventListener("click",function(){
+ syn.cancel();
+ var u=new SpeechSynthesisUtterance("Hello! Welcome to my e-portfolio. I am Mehedi Hasan, an M S c student and researcher in Applied Geoinformatics at the University of Salzburg, Austria. My research interests are risk assessment, including hazard, vulnerability and exposure, hydrological modeling, Geo A I and machine learning, climate resilience, and urbanization and its impacts.");
+ u.lang="en-US";syn.speak(u);
+});
 })();
 </script>
 </body>
