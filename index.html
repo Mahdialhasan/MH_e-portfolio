@@ -6,10 +6,12 @@
 <meta name="theme-color" content="#1769aa">
 <title>Mehedi Hasan | Academic Portfolio</title>
 <meta name="description" content="Academic Portfolio of Mehedi Hasan - MSc Student and Researcher in Applied Geoinformatics">
+<meta name="author" content="Mehedi Hasan">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mehedi Hasan | Academic Portfolio">
 <meta property="og:description" content="MSc Student and Researcher in Applied Geoinformatics, University of Salzburg">
 <meta property="og:image" content="Cover_Pic.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mehedi Hasan","jobTitle":"MSc Student & Researcher, Applied Geoinformatics","affiliation":{"@type":"CollegeOrUniversity","name":"University of Salzburg"},"sameAs":["https://www.linkedin.com/in/mehedi-hasan-97a2b3217/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
@@ -22,8 +24,6 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font:14px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--body);background-color:var(--bg);-webkit-font-smoothing:antialiased}
-/* Fixed background image (scroll korleo nore na). Opacity barate/komate: .bgop */
-/* GIF background: fit (contain), semi-transparent. Transparency barate/komate: .bg img.on{opacity} */
 .bg{position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;z-index:-1;overflow:hidden;pointer-events:none;transform:translateZ(0)}
 .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;object-position:center center;opacity:0;transition:opacity 2s var(--ease)}
 .bg img.wide{object-fit:fill}
@@ -57,7 +57,6 @@ nav{position:sticky;top:12px;z-index:100;max-width:1100px;margin:12px auto 0;pad
 @keyframes fl{0%{opacity:0;transform:scale(.5)}14%{opacity:.92;transform:scale(1)}55%{opacity:.92;transform:scale(1.1)}86%{opacity:.85;transform:scale(1.16)}100%{opacity:0;transform:scale(1.28)}}
 .hin{position:relative;z-index:2;flex:1;margin:18px;padding:20px 26px;display:flex;flex-wrap:wrap;gap:18px 26px;align-items:center;justify-content:space-between;background:linear-gradient(120deg,rgba(255,255,255,.62),rgba(255,236,196,.38) 55%,rgba(196,240,222,.38));border:1px solid rgba(255,255,255,.85);border-radius:18px;-webkit-backdrop-filter:blur(3px) saturate(1.2);backdrop-filter:blur(3px) saturate(1.2);box-shadow:0 18px 40px -24px rgba(15,23,42,.45)}
 .who{display:flex;gap:24px;align-items:center;flex:1;min-width:280px}
-/* Profile photo frame */
 .pf{position:relative;width:136px;height:136px;flex:none;border-radius:50%;padding:4px;background:linear-gradient(135deg,#1769aa 0%,#7cc0f0 55%,#ffffff 100%);box-shadow:0 14px 30px -10px rgba(15,23,42,.55),0 0 0 6px rgba(255,255,255,.35)}
 .pf::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:1.5px dashed rgba(23,105,170,.6);animation:spin 26s linear infinite}
 .pf img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid #fff;background:#cbd5e1}
@@ -83,17 +82,15 @@ h2::after{content:"";display:block;width:48px;height:3px;border-radius:3px;backg
 .about p{font-size:15px;line-height:1.8;margin-bottom:12px;max-width:80ch}
 .about p strong{color:var(--ink);font-weight:600}
 .about p.beyond{border-left:3px solid var(--acc);background:rgba(243,248,253,.55);border-radius:0 12px 12px 0;padding:10px 16px;margin-top:16px}
-/* In-text reference links (About me) */
 .about p a{color:var(--acc2);font-weight:500;border-bottom:1.5px dotted rgba(23,105,170,.6);transition:color .25s,border-color .25s,background .25s}
 .about p a:hover{color:var(--acc);border-bottom-style:solid;border-bottom-color:var(--acc);background:#eaf2fa;text-decoration:none}
 .about p a.ext::after{content:" ↗";font-size:.78em;color:var(--mut)}
 h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px}
-/* Interests block (full width) */
 .duo{margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
 .ilist{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 24px}
 .ilist li{position:relative;padding-left:18px;font-size:14px;color:var(--body)}
 .ilist li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--acc)}
-/* ===== RESEARCH THEME CARDS (shuffled image slideshow) ===== */
+/* ===== RESEARCH THEME CARDS ===== */
 .rt{padding:0;overflow:hidden;display:flex;flex-direction:column}
 .rm{position:relative;height:170px;flex:none;overflow:hidden;background:linear-gradient(120deg,#cfe0f1,#eaf2fa)}
 .rm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.14) translate(var(--tx,0),var(--ty,0));transition:opacity 1.2s var(--ease),transform 7s linear;will-change:opacity,transform}
@@ -107,7 +104,7 @@ h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px}
 .rt .ico{position:absolute;top:-20px;right:16px;margin:0;width:40px;height:40px;font-size:16px;background:#fff;box-shadow:0 8px 18px -8px rgba(15,23,42,.4);z-index:3}
 .rt h4{padding-right:44px;font-size:14.5px}
 .rt p.d{font-size:12.5px}
-/* ===== EDUCATION CARDS (image slideshow on the left) ===== */
+/* ===== EDUCATION ===== */
 .ed{display:flex;padding:0;align-items:stretch}
 .ed .rm{width:290px;min-height:200px;height:auto;border-radius:18px 0 0 18px}
 .ed .rb{flex:1;padding:22px 26px;min-width:0}
@@ -116,7 +113,7 @@ h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px}
 .ed .rm{width:100%;height:180px;min-height:0;border-radius:18px 18px 0 0}
 .ed .rb{padding:20px}
 }
-/* ===== PROJECTS / CONFERENCES: top photo strip + compact cards ===== */
+/* ===== PROJECTS / CONFERENCES ===== */
 .pstrip{position:relative;height:150px;margin-bottom:16px;border-radius:20px;overflow:hidden;background:rgba(255,255,255,.35);border:1px solid var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
 .pstrip .track{display:flex;width:max-content;height:100%;padding:9px 0;box-sizing:border-box;opacity:0;transition:opacity .8s var(--ease);will-change:transform}
 .pstrip.run .track{opacity:1;animation:pmL var(--dur,60s) linear infinite}
@@ -164,7 +161,7 @@ h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px}
 .yr{font-weight:700;font-size:13px;color:var(--acc);background:#eaf2fa;border-radius:10px;text-align:center;padding:6px 0}
 .pub a.ln{font-size:13px;font-weight:500}
 .tag{display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px}
-/* ===== FULL-CARD CLICKABLE (.lc) ===== */
+/* ===== FULL-CARD CLICKABLE ===== */
 .lc{position:relative;cursor:pointer}
 .lc::after{content:"↗";position:absolute;top:14px;right:18px;font-size:15px;font-weight:600;color:var(--mut);opacity:.45;transition:opacity .25s,color .25s,transform .3s var(--ease)}
 .lc:hover::after{opacity:1;color:var(--acc);transform:translate(2px,-2px)}
@@ -174,7 +171,7 @@ h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px}
 .lc a.in{position:relative;z-index:2}
 .lc:has(a.stretch:focus-visible){outline:2px solid var(--acc);outline-offset:2px}
 .lc a.stretch:focus-visible{outline:none}
-/* ===== CONFERENCE CARDS (shuffled slideshow on top) ===== */
+/* ===== CONFERENCE CARDS ===== */
 .conf{padding:0;overflow:hidden}
 .conf .rm{height:230px;width:100%;border-radius:0;background:#e2e8f0}
 .conf .rm img{transition:opacity 1.3s var(--ease),transform 8s linear}
@@ -197,6 +194,7 @@ h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px}
 .btn{background:#fff;color:var(--ink);border:0;border-radius:999px;padding:12px 24px;font:600 14px Inter,sans-serif;cursor:pointer;transition:transform .3s var(--ease),background .3s;white-space:nowrap}
 .btn:hover{background:#dcecfa;transform:translateY(-2px)}
 footer{text-align:center;padding:36px 16px 40px;font-size:13px;color:var(--mut)}
+footer a{font-weight:600}
 /* ===== MODAL ===== */
 .modal{position:fixed;inset:0;background:rgba(15,23,42,.55);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;z-index:300;opacity:0;visibility:hidden;transition:opacity .3s var(--ease),visibility .3s}
 .modal.open{opacity:1;visibility:visible}
@@ -208,7 +206,6 @@ footer{text-align:center;padding:36px 16px 40px;font-size:13px;color:var(--mut)}
 .opt:hover{transform:translateY(-2px);text-decoration:none}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .js .rv.in{opacity:1;transform:none}
-/* ===== UNIFIED REVEAL: one animation family for every block, direction + stagger vary ===== */
 .js .cv{opacity:0;transition:opacity .85s var(--ease) var(--d,0s),transform .85s var(--ease) var(--d,0s)}
 .js .cv[data-a="up"]{transform:translateY(28px)}
 .js .cv[data-a="left"]{transform:translateX(-36px)}
@@ -217,7 +214,6 @@ footer{text-align:center;padding:36px 16px 40px;font-size:13px;color:var(--mut)}
 .js .cv.in{opacity:1;transform:none}
 .ico{transition:transform .4s var(--ease),background .3s,color .3s}
 .card:hover .ico{background:var(--acc);color:#fff;transform:rotate(-6deg) scale(1.08)}
-/* ===== HERO: photo, name, role, dept, then buttons pop in one by one ===== */
 @keyframes hxIn{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
 @keyframes hxPop{0%{opacity:0;transform:translateY(22px) scale(.8)}60%{opacity:1;transform:translateY(-4px) scale(1.04)}100%{opacity:1;transform:none}}
 .head.in .pf{animation:hxIn .9s var(--ease) .15s backwards}
@@ -229,7 +225,6 @@ footer{text-align:center;padding:36px 16px 40px;font-size:13px;color:var(--mut)}
 .head.in .acts .b:nth-child(2){animation-delay:.87s}
 .head.in .acts .b:nth-child(3){animation-delay:.99s}
 .head.in .acts .b:nth-child(4){animation-delay:1.11s}
-/* ===== INNER CONTENT of every block follows its card, line by line ===== */
 @keyframes ctIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .ci :is(h4,.meta,.kv,p.d,.ln,.b2,.pt,.yr,.ico,.num,.cbadge){animation:ctIn .7s var(--ease) backwards;animation-delay:calc(var(--cd,0s) + var(--t,.25s))}
 .ci .yr,.ci .ico,.ci .num,.ci .cbadge{--t:.15s}
@@ -248,7 +243,7 @@ footer{text-align:center;padding:36px 16px 40px;font-size:13px;color:var(--mut)}
 .ci.about .duo{animation-delay:calc(var(--cd,0s) + .8s)}
 .ci.mentor p{animation-delay:calc(var(--cd,0s) + .35s)}
 .ci.mentor .btn{animation-delay:calc(var(--cd,0s) + .5s)}
-/* ===== NAV DROPDOWNS (hover) ===== */
+/* ===== NAV DROPDOWNS ===== */
 .lk[data-dd]::after{content:"▾";font-size:9px;margin-left:6px;opacity:.55;display:inline-block;transition:transform .3s var(--ease)}
 .lk.dd-on{background:#eaf0f7;color:var(--ink)}
 .lk.act.dd-on{background:var(--ink);color:#fff}
@@ -266,7 +261,7 @@ footer{text-align:center;padding:36px 16px 40px;font-size:13px;color:var(--mut)}
 .card[id],.ptabs[id]{scroll-margin-top:96px}
 .flash{animation:flashRing 1.3s ease-out 2}
 @keyframes flashRing{0%{box-shadow:0 0 0 0 rgba(23,105,170,.6)}70%{box-shadow:0 0 0 14px rgba(23,105,170,0)}100%{box-shadow:0 0 0 0 rgba(23,105,170,0)}}
-/* ===== PUBLICATION BRANCHES: tabs + compact lists ===== */
+/* ===== PUBLICATION TABS ===== */
 .ptabs{position:relative;display:inline-flex;gap:2px;max-width:100%;overflow-x:auto;scrollbar-width:none;padding:4px;margin-bottom:16px;background:linear-gradient(120deg,rgba(255,255,255,.75),rgba(255,236,200,.55));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px}
 .ptabs::-webkit-scrollbar{display:none}
 .ptind{position:absolute;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:var(--ink);transition:transform .45s var(--ease),width .45s var(--ease)}
@@ -328,7 +323,6 @@ html{scroll-behavior:auto}
 *,*::before,*::after{transition-duration:.01ms!important;animation:none!important}
 .js .rv,.js .cv{opacity:1;transform:none}.pl img{transform:none}.fp,.fq{opacity:.85}
 }
-
 .sec>h2::after{content:"";display:block;width:54px;height:4px;border-radius:4px;margin-top:6px;background:linear-gradient(90deg,#0f4c81,#7cc0f0)}
 .tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .tile{position:relative;height:300px;border-radius:22px;overflow:hidden;cursor:pointer;color:#fff;box-shadow:0 18px 36px -24px #0f172a}
@@ -345,7 +339,7 @@ html{scroll-behavior:auto}
 .tile,.pw{transition:transform .3s var(--ease),box-shadow .3s var(--ease)}.tile:hover,.pw:hover{transform:translateY(-5px);box-shadow:0 26px 44px -26px #0f4c81}
 .fund{display:inline-block;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;background:#e0eefb;color:#0f4c81}
 .reader{position:fixed;inset:0;z-index:250;background:#fff;overflow-y:auto;display:none}.reader.open{display:block}
-.rclose{position:fixed;top:14px;right:18px;border:0;border-radius:999px;padding:9px 16px;background:var(--ink);color:#fff;cursor:pointer}
+.rclose{position:fixed;top:14px;right:18px;border:0;border-radius:999px;padding:9px 16px;background:var(--ink);color:#fff;cursor:pointer;z-index:2}
 .art{max-width:860px;margin:0 auto;padding:70px 18px;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
 .art h1{font:700 clamp(26px,4vw,40px)/1.2 Georgia,serif;color:var(--ink)}
 .art h2,.art h3{font-family:Georgia,serif;color:var(--ink);margin:30px 0 8px}
@@ -359,7 +353,6 @@ html{scroll-behavior:auto}
 .act2 span{border-style:dashed;color:var(--mut)}
 .rnav{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:16px}
 @media(max-width:760px){.tg,.pw{grid-template-columns:1fr}.pw:nth-child(even) .rm{order:0}.pw .rm{min-height:210px;height:210px}}
-
 .art{text-align:left}.art h1,.art .role{text-align:center}
 .sum{background:#f0f0f2;padding:30px 34px;margin:30px 0}.sum h2{margin:0 0 16px}
 .sum p{font-weight:500;color:var(--ink);text-align:justify;hyphens:auto;font-size:15px}.sum p:last-child{margin-bottom:0}
@@ -369,9 +362,30 @@ html{scroll-behavior:auto}
 .pw .rm{height:230px;min-height:0;flex:none;border-bottom:1px solid var(--line)}
 .pw .pb{padding:20px 22px;display:flex;flex-direction:column;align-items:flex-start;flex:1}.pw h4{font-size:17px}.pw .more{margin-top:auto}.pw .pb>p{margin-bottom:14px}
 @media(max-width:760px){.pws,.duo2{grid-template-columns:1fr}.sum{padding:22px 18px}.sum p{text-align:left}}
+.tg .tile:last-child:nth-child(odd){grid-column:1/-1}
+.reader{background:linear-gradient(180deg,#e7f0fa 0,#fff 420px)}
+.art h1::after{content:"";display:block;width:70px;height:4px;margin:14px auto 0;border-radius:4px;background:var(--acc)}
+.sum{background:#fff;border-left:5px solid var(--acc2);border-radius:14px;box-shadow:0 16px 40px -28px #0f4c81}
+.sum p{font-weight:400;line-height:1.9;font-size:16px}
+.art figure>img{border-radius:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:26px 0}
+.stats div{background:var(--acc2);color:#fff;border-radius:14px;padding:18px;text-align:center}.stats b{display:block;font:700 30px Georgia,serif}.stats span{font-size:13px}
+/* ===== NEW: skip link, section intro, back-to-top, reader progress, generated figures ===== */
+.skip{position:fixed;left:12px;top:-60px;z-index:400;background:var(--ink);color:#fff;padding:9px 16px;border-radius:999px;font-weight:600;transition:top .25s var(--ease)}
+.skip:focus{top:12px;color:#fff;text-decoration:none}
+.sub{margin:-6px 0 20px;max-width:70ch;color:var(--mut);font-size:14.5px}
+.totop{position:fixed;right:18px;bottom:18px;z-index:120;width:44px;height:44px;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:18px;cursor:pointer;box-shadow:0 10px 22px -8px rgba(15,23,42,.6);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .3s,transform .3s var(--ease),visibility .3s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--acc)}
+.rprog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#0f4c81,#7cc0f0);transform:scaleX(0);transform-origin:0 50%;z-index:3}
+.gen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gen figure{margin:10px 0}
+@media(max-width:760px){.gen{grid-template-columns:1fr}}
+.tile:focus-visible,.pw:focus-visible{outline:3px solid #7cc0f0;outline-offset:3px}
 </style>
 </head>
 <body>
+<a class="skip" href="#about">Skip to content</a>
 <div class="bg" id="bg" aria-hidden="true"><img class="wide" src="BG_1.gif" alt=""><img class="wide" src="BG_3.gif" alt=""></div>
 <div class="prog" id="prog"></div>
 <nav><div class="nav" id="nav">
@@ -383,7 +397,6 @@ html{scroll-behavior:auto}
 <div class="cover">
 <div class="pl" id="pl">
 <img src="Cover_Pic.png" alt="">
-<!-- Aro cover chhobi dile auto smooth cross-dissolve hobe: <img src="Cover_2.png" alt=""> -->
 </div>
 <div class="float" aria-hidden="true">
 <img class="fp p1" src="JnU_Conference.jpg" alt="">
@@ -415,9 +428,7 @@ html{scroll-behavior:auto}
 <p>I use <a href="#skills">GIS, remote sensing, and Python</a>, together with high-resolution satellite imagery, spatial statistics, <a href="#themes">machine learning</a>, hydro-climatic data, and <a class="ext" href="https://link.springer.com/article/10.1007/s41748-025-00942-2" target="_blank" rel="noopener">spatial MCDA</a> to understand environmental risk dynamics and how they affect vulnerable populations.</p>
 <p>I have authored/co-authored <a href="#publications">5 peer-reviewed papers</a> in <a class="ext" href="https://doi.org/10.1080/19475705.2026.2729590" target="_blank" rel="noopener">Taylor &amp; Francis</a>, <a class="ext" href="https://doi.org/10.1016/j.nexres.2026.101556" target="_blank" rel="noopener">Elsevier</a>, and <a class="ext" href="https://link.springer.com/article/10.1007/s41748-025-00942-2" target="_blank" rel="noopener">Springer Nature</a> journals on <a class="ext" href="https://doi.org/10.1080/19475705.2026.2729590" target="_blank" rel="noopener">multi-hazard mapping</a>, <a class="ext" href="https://doi.org/10.1016/j.nexres.2026.101556" target="_blank" rel="noopener">wetland dynamics</a>, and <a class="ext" href="https://link.springer.com/article/10.1007/s41748-025-00942-2" target="_blank" rel="noopener">flash flood prediction</a>, with <a href="#publications">more manuscripts under review</a> and several others in progress.</p>
 <p>I bring <a href="#experience">four professional roles</a> in GIS and research, most recently as a GIS Analyst at the <a class="ext" href="https://www.iwmbd.org/" target="_blank" rel="noopener">Institute of Water Modelling (IWM)</a>, and I have presented at <a href="#conferences">international conferences</a> in Bangladesh and Thailand, including ICLESSD-2025 and IWTACC-2025.</p>
-<p class="beyond"><strong>Beyond research:</strong> Having started my academic journey in Bangladesh, I enjoy <a href="#mentorship">mentoring students</a> who face academic or research challenges in GIScience and Remote Sensing.
-<!-- Nijer hobby/interest thakle ekhane likho, jemon: Outside of academia, I ... -->
-</p>
+<p class="beyond"><strong>Beyond research:</strong> Having started my academic journey in Bangladesh, I enjoy <a href="#mentorship">mentoring students</a> who face academic or research challenges in GIScience and Remote Sensing.</p>
 <div class="duo">
 <h3>Interests</h3>
 <ul class="ilist">
@@ -436,11 +447,13 @@ html{scroll-behavior:auto}
 </section>
 <section class="sec rv" id="themes">
 <h2>Research themes</h2>
+<p class="sub">Five questions I keep coming back to. Open any tile for a short report.</p>
 <div class="tg">
-<div class="tile" data-r="flood"><div class="rm" data-imgs="Flood_Hazard.jpg|LS_Hazard.webp|Cyclone_Hazard.jpg|Drought_Hazard.jfif|Earthquake_Hazard.jpg"></div><div class="tx"><h4>Hazard, Vulnerability & Risk</h4><p>Where hazards may strike, and who is exposed.</p><button type="button" class="more">Read report</button></div></div>
-<div class="tile" data-r="geoai"><div class="rm" data-imgs="GeoAI &amp; Machine Learning_1.jfif|GeoAI &amp; Machine Learning_2.jfif|GeoAI &amp; Machine Learning_3.jfif|GeoAI &amp; Machine Learning_4.jfif|GeoAI &amp; Machine Learning_5.jfif|GeoAI &amp; Machine Learning_6.jfif"></div><div class="tx"><h4>GeoAI & Machine Learning</h4><p>Finding spatial patterns that manual mapping misses.</p><button type="button" class="more">Read report</button></div></div>
-<div class="tile" data-r="climate"><div class="rm" data-imgs="Climate Resilience_1.png|Climate Resilience_2.jfif|Climate Resilience_3.jfif|Climate Resilience_4.jfif|Climate Resilience_5.jfif"></div><div class="tx"><h4>Climate Resilience</h4><p>Heat, wetlands and livelihoods under a changing climate.</p><button type="button" class="more">Read report</button></div></div>
-<div class="tile" data-r="hydro"><div class="rm" data-imgs="Hydrological Modeling_1.jfif|Hydrological Modeling_2.jfif|Hydrological Modeling_3.jfif|Hydrological Modeling_4.jfif"></div><div class="tx"><h4>Hydrological Modeling</h4><p>How water moves, floods and drains.</p><button type="button" class="more">Read report</button></div></div>
+<div class="tile" data-r="flood" tabindex="0" role="button" aria-label="Open report: Hazard, Vulnerability and Risk"><div class="rm" data-imgs="Flood_Hazard.jpg|LS_Hazard.webp|Cyclone_Hazard.jpg|Drought_Hazard.jfif|Earthquake_Hazard.jpg"></div><div class="tx"><h4>Hazard, Vulnerability &amp; Risk</h4><p>Real-time problem solving, damage prediction and early warning for communities in harm's way.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
+<div class="tile" data-r="geoai" tabindex="0" role="button" aria-label="Open report: GeoAI and Machine Learning"><div class="rm" data-imgs="GeoAI &amp; Machine Learning_1.jfif|GeoAI &amp; Machine Learning_2.jfif|GeoAI &amp; Machine Learning_3.jfif|GeoAI &amp; Machine Learning_4.jfif|GeoAI &amp; Machine Learning_5.jfif|GeoAI &amp; Machine Learning_6.jfif"></div><div class="tx"><h4>GeoAI &amp; Machine Learning</h4><p>Teaching models to see the spatial patterns that maps alone can't show.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
+<div class="tile" data-r="climate" tabindex="0" role="button" aria-label="Open report: Climate Resilience"><div class="rm" data-imgs="Climate Resilience_1.png|Climate Resilience_2.jfif|Climate Resilience_3.jfif|Climate Resilience_4.jfif|Climate Resilience_5.jfif"></div><div class="tx"><h4>Climate Resilience</h4><p>Who can cope with a changing climate, and who needs help first.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
+<div class="tile" data-r="hydro" tabindex="0" role="button" aria-label="Open report: Hydrological Modeling"><div class="rm" data-imgs="Hydrological Modeling_1.jfif|Hydrological Modeling_2.jfif|Hydrological Modeling_3.jfif|Hydrological Modeling_4.jfif"></div><div class="tx"><h4>Hydrological Modeling</h4><p>How water moves, floods and drains, and who lives downstream.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
+<div class="tile" data-r="urban" tabindex="0" role="button" aria-label="Open report: Urbanization and Its Impacts"><div class="rm" data-imgs="JnU_conf_1.jpg|JnU_conf_2.jpg|JnU_conf_3.jpg|JnU_conf_4.jpg|JnU_conf_5.jpg|JnU_conf_6.jpg|JnU_conf_7.jpg|JnU_conf_8.jpg|JnU_conf_9.jpg"></div><div class="tx"><h4>Urbanization &amp; Its Impacts</h4><p>When ponds become buildings, cities get hotter. I map it and forecast it.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
 </div>
 </section>
 <section class="sec rv" id="education">
@@ -499,10 +512,8 @@ html{scroll-behavior:auto}
 </section>
 <section class="sec rv" id="conferences">
 <h2>Conferences and Seminars</h2>
-<!-- Moving photo strip (all conference photos, shuffled) -->
 <div class="pstrip cstrip" data-dir="left" data-imgs="JnU_conf_1.jpg|JnU_conf_2.jpg|JnU_conf_3.jpg|JnU_conf_4.jpg|JnU_conf_5.jpg|JnU_conf_6.jpg|JnU_conf_7.jpg|JnU_conf_8.jpg|JnU_conf_9.jpg|Thai_conf_1.jpg|Thai_conf_2.jpg|Thai_conf_3.jpg|Thai_conf_4.jpg|Thai_conf_5.jpg|Thai_conf_6.jpg|Thai_conf_7.jpg|Thai_conf_8.jpg|Thai_conf_9.jpg"></div>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
-<!-- ICLESSD-2025 (Jagannath University photos) -->
 <div class="card hv conf lc" id="conf-1">
 <div class="rm" data-imgs="JnU_conf_1.jpg|JnU_conf_2.jpg|JnU_conf_3.jpg|JnU_conf_4.jpg|JnU_conf_5.jpg|JnU_conf_6.jpg|JnU_conf_7.jpg|JnU_conf_8.jpg|JnU_conf_9.jpg"><span class="cbadge">Dhaka, Bangladesh</span></div>
 <div class="in">
@@ -512,7 +523,6 @@ html{scroll-behavior:auto}
 <a class="ln stretch" href="abstracts/iclessd-2025.html">Read Full Abstract →</a>
 </div>
 </div>
-<!-- IWTACC-2025 (Thailand photos) -->
 <div class="card hv conf lc" id="conf-2">
 <div class="rm" data-imgs="Thai_conf_1.jpg|Thai_conf_2.jpg|Thai_conf_3.jpg|Thai_conf_4.jpg|Thai_conf_5.jpg|Thai_conf_6.jpg|Thai_conf_7.jpg|Thai_conf_8.jpg|Thai_conf_9.jpg"><span class="cbadge">Bangkok, Thailand</span></div>
 <div class="in">
@@ -546,7 +556,8 @@ html{scroll-behavior:auto}
 </div>
 </section>
 </div>
-<footer>&copy; 2026 Mehedi Hasan · Applied Geoinformatics, University of Salzburg</footer>
+<footer>&copy; 2026 Mehedi Hasan · Applied Geoinformatics, University of Salzburg · <a href="#">Back to top</a></footer>
+<button type="button" class="totop" id="totop" aria-label="Back to top">↑</button>
 <div class="modal" id="cvModal" role="dialog" aria-modal="true" aria-label="Curriculum Vitae" aria-hidden="true">
 <div class="mc cvbox">
 <div class="cvbar"><h3>Curriculum Vitae</h3>
@@ -565,8 +576,7 @@ html{scroll-behavior:auto}
 </div></div>
 <script>
 (function(){
-/* Hero cover: every site image except the profile photo, shuffled + cross-dissolve */
-var HERO_POOL=["Background_Pic.png", "coverpic.jpg", "JnU_Conference.jpg", "Thailand_Conference_1.jpg", "Flood_Hazard.jpg", "LS_Hazard.webp", "Cyclone_Hazard.jpg", "Drought_Hazard.jfif", "Earthquake_Hazard.jpg", "GeoAI & Machine Learning_1.jfif", "GeoAI & Machine Learning_2.jfif", "GeoAI & Machine Learning_3.jfif", "GeoAI & Machine Learning_4.jfif", "GeoAI & Machine Learning_5.jfif", "GeoAI & Machine Learning_6.jfif", "Climate Resilience_1.png", "Climate Resilience_2.jfif", "Climate Resilience_3.jfif", "Climate Resilience_4.jfif", "Climate Resilience_5.jfif", "Hydrological Modeling_1.jfif", "Hydrological Modeling_2.jfif", "Hydrological Modeling_3.jfif", "Hydrological Modeling_4.jfif", "PLUS_7.jpg", "Plus_1.jpg", "PLUS_2.jpg", "PLUS_3.jpg", "PLUS_4.jpg", "PLUS_5.jpg", "PLUS_6.jpg", "JnU_1.jpg", "JnU_2.jpg", "Land_1.jpg", "Land_2.jpg", "Land__3.jpg", "Land__4.jpg", "Land__5.jpg", "Land__6.jpg", "Pirojpur_Road_Network_Map.jpg", "Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg", "Pirojpur_Integrated_Drainage_and_Urban_Features.jpg", "Pirojpur_Road_and_Roadside_Drainage.jpg", "JnU_conf_1.jpg", "JnU_conf_2.jpg", "JnU_conf_3.jpg", "JnU_conf_4.jpg", "JnU_conf_5.jpg", "JnU_conf_6.jpg", "JnU_conf_7.jpg", "JnU_conf_8.jpg", "JnU_conf_9.jpg", "Thai_conf_1.jpg", "Thai_conf_2.jpg", "Thai_conf_3.jpg", "Thai_conf_4.jpg", "Thai_conf_5.jpg", "Thai_conf_6.jpg", "Thai_conf_7.jpg", "Thai_conf_8.jpg", "Thai_conf_9.jpg"];
+var HERO_POOL=["Background_Pic.png","coverpic.jpg","JnU_Conference.jpg","Thailand_Conference_1.jpg","Flood_Hazard.jpg","LS_Hazard.webp","Cyclone_Hazard.jpg","Drought_Hazard.jfif","Earthquake_Hazard.jpg","GeoAI & Machine Learning_1.jfif","GeoAI & Machine Learning_2.jfif","GeoAI & Machine Learning_3.jfif","GeoAI & Machine Learning_4.jfif","GeoAI & Machine Learning_5.jfif","GeoAI & Machine Learning_6.jfif","Climate Resilience_1.png","Climate Resilience_2.jfif","Climate Resilience_3.jfif","Climate Resilience_4.jfif","Climate Resilience_5.jfif","Hydrological Modeling_1.jfif","Hydrological Modeling_2.jfif","Hydrological Modeling_3.jfif","Hydrological Modeling_4.jfif","PLUS_7.jpg","Plus_1.jpg","PLUS_2.jpg","PLUS_3.jpg","PLUS_4.jpg","PLUS_5.jpg","PLUS_6.jpg","JnU_1.jpg","JnU_2.jpg","Land_1.jpg","Land_2.jpg","Land__3.jpg","Land__4.jpg","Land__5.jpg","Land__6.jpg","Pirojpur_Road_Network_Map.jpg","Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg","Pirojpur_Integrated_Drainage_and_Urban_Features.jpg","Pirojpur_Road_and_Roadside_Drainage.jpg","JnU_conf_1.jpg","JnU_conf_2.jpg","JnU_conf_3.jpg","JnU_conf_4.jpg","JnU_conf_5.jpg","JnU_conf_6.jpg","JnU_conf_7.jpg","JnU_conf_8.jpg","JnU_conf_9.jpg","Thai_conf_1.jpg","Thai_conf_2.jpg","Thai_conf_3.jpg","Thai_conf_4.jpg","Thai_conf_5.jpg","Thai_conf_6.jpg","Thai_conf_7.jpg","Thai_conf_8.jpg","Thai_conf_9.jpg"];
 var plEl=document.getElementById("pl"),slides=[plEl.querySelector("img")],idx=0,qi=0;
 var heroReduce=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
 requestAnimationFrame(function(){requestAnimationFrame(function(){slides[0]&&slides[0].classList.add("on")})});
@@ -591,14 +601,16 @@ document.querySelectorAll(".fp").forEach(function(f){
   if(src!==f.src)f.src=src;
  });
 });
-var pl=document.getElementById("pl"),prog=document.getElementById("prog"),tick=false;
+var pl=document.getElementById("pl"),prog=document.getElementById("prog"),tt=document.getElementById("totop"),tick=false;
 function onScroll(){
 var y=window.scrollY,max=document.documentElement.scrollHeight-window.innerHeight;
 prog.style.transform="scaleX("+(max>0?y/max:0)+")";
 if(y<500)pl.style.transform="translate3d(0,"+Math.min(y*.1,28)+"px,0)";
+tt.classList.toggle("show",y>700);
 tick=false;
 }
 window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+tt.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});
 document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
 var links=document.querySelectorAll(".lk"),map={};
@@ -608,7 +620,7 @@ if(e.isIntersecting){links.forEach(function(a){a.classList.remove("act")});var a
 })},{rootMargin:"-40% 0px -55% 0px"});
 Object.keys(map).forEach(function(id){var s=document.getElementById(id);if(s)so.observe(s)});
 })();
-/* Slideshows (.rm): shuffled, staggered, Ken Burns drift, works with any number of images */
+/* Slideshows (.rm) */
 (function(){
 var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -617,9 +629,7 @@ document.querySelectorAll(".rm").forEach(function(box){
 var names=shuffle((box.getAttribute("data-imgs")||"").split("|").filter(Boolean));
 var imgs=[],cur=-1,timer=null,visible=false,dots=document.createElement("div");
 dots.className="dots";box.appendChild(dots);
-function sync(){
- Array.prototype.forEach.call(dots.children,function(d,i){d.classList.toggle("on",i===cur)});
-}
+function sync(){Array.prototype.forEach.call(dots.children,function(d,i){d.classList.toggle("on",i===cur)})}
 function show(i){
  if(!imgs.length)return;
  if(cur>-1&&imgs[cur])imgs[cur].classList.remove("on");
@@ -630,7 +640,7 @@ function show(i){
 function next(){
  if(imgs.length<2)return;
  var n=cur+1;
- if(n>=imgs.length){ // cycle finished: reshuffle, avoid repeating the current one first
+ if(n>=imgs.length){
   var last=imgs[cur];shuffle(imgs);
   if(imgs[0]===last){var k=1+Math.floor(Math.random()*(imgs.length-1));imgs[0]=imgs[k];imgs[k]=last}
   n=0;
@@ -658,7 +668,7 @@ new IntersectionObserver(function(es){es.forEach(function(e){visible=e.isInterse
 document.addEventListener("visibilitychange",function(){document.hidden?stop():(visible&&start())});
 });
 })();
-/* Top photo strips (Research, Projects, Conferences): random order, natural size, constant speed */
+/* Photo strips */
 (function(){
 document.querySelectorAll(".pstrip").forEach(function(box){
 var names=(box.getAttribute("data-imgs")||"").split("|").filter(Boolean);
@@ -686,7 +696,7 @@ names.forEach(function(n,k){
 });
 });
 })();
-/* Unified reveal: same animation family on every block; direction (left/up/right/zoom) and stagger vary */
+/* Unified reveal */
 (function(){
 var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
 if(reduce)return;
@@ -715,7 +725,7 @@ tag(document.querySelectorAll(".ilist li"),"up",.05);
 tag(document.querySelectorAll(".skills span"),"zoom",.05);
 tag(document.querySelectorAll(".mentor"),"zoom",0);
 })();
-/* Nav dropdowns (hover), publication tabs, jump-to-block, CV viewer */
+/* Nav dropdowns, publication tabs, jump-to-block, CV viewer */
 (function(){
 function mk(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 var DD={
@@ -739,7 +749,6 @@ var DD={
   {t:"Google Earth Engine (GEE)",to:"cert-4"},
   {t:"Application of GIS",to:"cert-5"}]
 };
-/* ---- publication tabs ---- */
 var tabs=document.getElementById("ptabs"),ind=tabs.querySelector(".ptind"),btns=[].slice.call(tabs.querySelectorAll(".ptb"));
 function moveInd(){var on=tabs.querySelector(".ptb.on");if(!on)return;ind.style.width=on.offsetWidth+"px";ind.style.transform="translateX("+on.offsetLeft+"px)"}
 function activateTab(name){
@@ -750,7 +759,6 @@ function activateTab(name){
 btns.forEach(function(b){b.addEventListener("click",function(){activateTab(b.getAttribute("data-tab"))})});
 moveInd();window.addEventListener("resize",moveInd);window.addEventListener("load",moveInd);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(moveInd);
-/* ---- jump to a block (opens the right tab first, then flashes the block) ---- */
 function flash(el){if(!el.classList.contains("card"))return;el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");setTimeout(function(){el.classList.remove("flash")},2700)}
 function goTo(id,tab){
  var el=document.getElementById(id);if(!el)return;
@@ -758,7 +766,6 @@ function goTo(id,tab){
  if(tab)activateTab(tab);else if(pn)activateTab(pn.id.replace("pp-",""));
  setTimeout(function(){el.scrollIntoView({behavior:"smooth",block:"start"});flash(el)},(tab||pn)?90:0);
 }
-/* ---- dropdown panel ---- */
 var links=[].slice.call(document.querySelectorAll(".lk[data-dd]"));
 var dd=mk("div","dd");dd.id="dd";dd.setAttribute("role","menu");document.body.appendChild(dd);
 var hideT=null,curKey=null;
@@ -804,19 +811,18 @@ if(canHover){
  window.addEventListener("resize",closeDD);
 }
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeDD()});
-/* ---- CV viewer (Website / CV button) ---- */
 var cvm=document.getElementById("cvModal"),frame=document.getElementById("cvFrame"),cvBtn=document.getElementById("cvBtn");
 function openCV(){if(!frame.getAttribute("src"))frame.setAttribute("src",frame.getAttribute("data-src"));cvm.classList.add("open");cvm.setAttribute("aria-hidden","false");document.body.style.overflow="hidden"}
 function closeCV(){cvm.classList.remove("open");cvm.setAttribute("aria-hidden","true");document.body.style.overflow=""}
 cvBtn.addEventListener("click",function(e){
- if(window.matchMedia&&matchMedia("(max-width:760px)").matches)return; /* phones: open the PDF directly in a new tab */
+ if(window.matchMedia&&matchMedia("(max-width:760px)").matches)return;
  e.preventDefault();openCV();
 });
 document.getElementById("cvClose").addEventListener("click",closeCV);
 cvm.addEventListener("click",function(e){if(e.target===cvm)closeCV()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeCV()});
 })();
-/* Background GIFs: cross-fade one after another (random start, skips broken files) */
+/* Background GIFs */
 (function(){
 var imgs=Array.prototype.slice.call(document.querySelectorAll("#bg img")),ok=[],cur=-1;
 if(!imgs.length)return;
@@ -843,13 +849,57 @@ function closeModal(){m.classList.remove("open");m.setAttribute("aria-hidden","t
 m.addEventListener("click",function(e){if(e.target===m)closeModal()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal()});
 </script>
-<div class="reader" id="reader" role="dialog" aria-modal="true"><button type="button" class="rclose" id="rclose">&times; Close</button><article class="art" id="art"></article></div>
+<div class="reader" id="reader" role="dialog" aria-modal="true"><div class="rprog" id="rprog"></div><button type="button" class="rclose" id="rclose">&times; Close</button><article class="art" id="art"></article></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
 <script>
 (function(){
-var R={"flood": {"t": "Hazard, Vulnerability & Risk", "role": "Research theme report", "imgs": [["Flood_Hazard.jpg", "Flood Event over the localities"], ["LS_Hazard.webp", "Landslide hazard in hilly area"], ["Cyclone_Hazard.jpg", "Cyclone intensity in coastal area"], ["Drought_Hazard.jfif", "Drought hazard in crop field"], ["Earthquake_Hazard.jpg", "Major shakings over the territory with Magnitude lvl"]], "h": "<div class=\"sum\"><h2>Research Summary</h2><p>Floods, cyclones, landslides, droughts and earthquakes can take lives, destroy homes and crops, and set livelihoods back for years, and in coastal Bangladesh several can hit the same community. My work looks at where these hazards may strike, who is exposed and how vulnerable they are. I bring satellite, terrain, hydro-climatic and socio-economic data into GIS, build factor layers and a hazard inventory, and model susceptibility with machine learning or spatial MCDM. The validated risk maps can help planners decide what to protect, where to build and where to send help first.</p><p><strong>Keywords:</strong> multi-hazard mapping, vulnerability, risk assessment, GIS, MCDM</p></div>"}, "geoai": {"t": "GeoAI & Machine Learning", "role": "Research theme report", "imgs": [["GeoAI & Machine Learning_1.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_2.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_3.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_4.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_5.jfif", "GeoAI & Machine Learning"], ["GeoAI & Machine Learning_6.jfif", "GeoAI & Machine Learning"]], "h": "<div class=\"sum\"><h2>Research Summary</h2><p>Machine learning can weigh many spatial variables at once, which makes hazard and land change mapping faster and more consistent. The stakes are high, because a poorly validated model can mark a dangerous place as safe. I therefore prepare verified training samples, screen the predictor variables, train and compare models in Python, and test them on unseen data. I also look at which factors drive each result, so that the maps are understandable as well as accurate.</p><p><strong>Keywords:</strong> machine learning, deep learning, Python, susceptibility modeling</p></div>"}, "climate": {"t": "Climate Resilience", "role": "Research theme report", "imgs": [["Climate Resilience_1.png", "Climate Resilience"], ["Climate Resilience_2.jfif", "Climate Resilience"], ["Climate Resilience_3.jfif", "Climate Resilience"], ["Climate Resilience_4.jfif", "Climate Resilience"], ["Climate Resilience_5.jfif", "Climate Resilience"]], "h": "<div class=\"sum\"><h2>Research Summary</h2><p>Urban heat, shrinking wetlands and climate-driven migration affect health, income and food security, and they often hit vulnerable people hardest. My work follows how places are changing over time using multi-date satellite images. From these I derive land surface temperature and land cover, detect changes including wetland loss, and link them to livelihoods and planning needs. The aim is to show where people and ecosystems most need support.</p><p><strong>Keywords:</strong> land surface temperature, wetland change, migration, resilience</p></div>"}, "hydro": {"t": "Hydrological Modeling", "role": "Research theme report", "imgs": [["Hydrological Modeling_1.jfif", "Hydrological Modeling"], ["Hydrological Modeling_2.jfif", "Hydrological Modeling"], ["Hydrological Modeling_3.jfif", "Hydrological Modeling"], ["Hydrological Modeling_4.jfif", "Hydrological Modeling"]], "h": "<div class=\"sum\"><h2>Research Summary</h2><p>Flash floods can arrive with little warning, and waterlogging can disrupt towns and farms long after the rain stops. Modeling how water moves across a landscape supports drainage design, flood preparedness and water management. I prepare elevation, rainfall and river data, delineate drainage and catchments, and simulate flow with HEC-RAS or assess risk with spatial MCDA. I then compare the results with observations and map the affected areas.</p><p><strong>Keywords:</strong> drainage, catchment, flash flood, HEC-RAS, spatial MCDA</p></div>"}, "p1": {"t": "Mouza and Plot-Based Digital Cadastral Mapping and Land Zoning Project", "role": "GIS Analyst, Institute of Water Modelling (IWM)", "imgs": [["Land_1.jpg", "Land zoning project view"], ["Land_2.jpg", "Land zoning project view"], ["Land__3.jpg", "Land zoning project view"], ["Land__4.jpg", "Land zoning project view"], ["Land__5.jpg", "Land zoning project view"], ["Land__6.jpg", "Land zoning project view"]], "h": "<div class=\"sum\"><h2>Project Summary</h2><p>Land information at mouza and plot level is the basis for deciding how land should be used. This national project carries out digital cadastral mapping and land zoning at that level, and is available through a public web portal. It aims to support planned, zone-based land use across Bangladesh, make plot-level information easier to access, help protect farmland, wetlands and forests from unplanned conversion, and give development planning a shared spatial basis.</p><p><strong>Acknowledgments:</strong> This project is funded by the Ministry of Land, Government of Bangladesh, through the Institute of Water Modelling (IWM), where I worked as a GIS Analyst.</p></div>", "link": "https://map.land.gov.bd/", "proj": 1}, "p2": {"t": "Integrated Drainage Infrastructure Planning for Groundwater Recharge and Stormwater Management in Pirojpur Pourashava", "role": "Freelancer, Urban Development Directorate (UDD) project", "imgs": [["Pirojpur_Integrated_Drainage_and_Urban_Features.jpg", "Integrated drainage and urban features"], ["Pirojpur_Road_Network_Map.jpg", "Road network"], ["Pirojpur_Road_and_Roadside_Drainage.jpg", "Roads and roadside drainage"], ["Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg", "Drainage pits and waterbody boundaries"]], "h": "<div class=\"sum\"><h2>Project Summary</h2><p>This project treats rainwater as a resource: carry away the excess safely and keep as much as possible to refill groundwater. To plan drainage for Pirojpur Pourashava, the road network, roadside drainage, drainage pits and waterbody boundaries were mapped and then combined with urban features into one integrated picture.</p><p>If implemented, water held in pits and ponds can soak in and help recharge groundwater, and retained pond water can serve household, garden and firefighting needs in dry months. The plan can also reduce monsoon waterlogging and stagnant water that breeds mosquitoes, extend road life, guide drainage budgets and help protect waterbodies from filling and encroachment.</p><p><strong>Acknowledgments:</strong> This project is funded by the Government of Bangladesh through the Urban Development Directorate (UDD). I contributed as a freelancer.</p></div>", "link": "", "proj": 1}, "ta": {"t": "Terrain Analysis", "role": "Spatial analysis project", "imgs": [["Task1_Map_final_TA.png", "Terrain map"], ["Task2_Aspect_TA.png", "Aspect"], ["Task2_Slope_Aspect_map_TA.png", "Slope and aspect"], ["Task2_Slope_histogram_TA.png", "Slope histogram"], ["Task3_Histograms_per_zone_TA.png", "Histograms per zone"], ["Figure_06_Zones_and_Mean_Slope_TA.png", "Zones and mean slope"]], "h": "<div class=\"sum\"><h2>Project Summary</h2><p>The shape of the land affects where water flows, where soil erodes and where it is safe to build. This study describes the terrain through slope and aspect, and compares how slope differs between zones. Its outputs are slope and aspect maps, slope histograms and a zone-wise mean slope figure. Results like these can inform site selection, erosion and landslide screening, and drainage planning.</p><p><strong>Acknowledgments:</strong> This was an unpaid project.</p></div>", "link": "", "proj": 1, "doc": "MSA_Terrain_Analysis-v2.docx"}, "na": {"t": "Network Analysis", "role": "Spatial analysis project", "imgs": [["Task_01_NA.jpg", "Task 1"], ["Task_02_Map_NA.jpg", "Task 2 map"], ["Task_03_NA.jpg", "Task 3"], ["Task_04_NA.jpg", "Task 4"]], "h": "<div class=\"sum\"><h2>Project Summary</h2><p>Networks decide how easily people and services can reach one another. This GIS study analyses connectivity and movement across a network, presented through a sequence of task maps and results. Network analysis of this kind can support route planning, service coverage and emergency response.</p><p><strong>Acknowledgments:</strong> This was an unpaid project.</p></div>", "link": "", "proj": 1, "doc": "MSA_Network_Analysis.docx"}},K=["p1","p2","ta","na"];
-var box=document.getElementById("reader"),art=document.getElementById("art"),depth=0,last;
-function fig(x){return'<figure><img src="'+encodeURI(x[0])+'" alt="'+x[1]+'"><figcaption>Figure: '+x[1]+'. © Mehedi Hasan</figcaption></figure>'}
+var JC="Presentation at ICLESSD-2025, Jagannath University";
+var R={
+"flood":{t:"Hazard, Vulnerability & Risk",role:"Research theme report",
+imgs:[["Flood_Hazard.jpg","Flood event over the localities"],["LS_Hazard.webp","Landslide hazard in hilly area"],["Cyclone_Hazard.jpg","Cyclone intensity in coastal area"],["Drought_Hazard.jfif","Drought hazard in crop field"],["Earthquake_Hazard.jpg","Major shakings over the territory with magnitude level"]],
+h:'<div class="stats"><div><b>16.08%</b><span>of Kalapara at very high multi-hazard risk</span></div><div><b>34.03%</b><span>of Kalapara at high risk</span></div><div><b>21.43%</b><span>of Rangpur at very high seismic risk</span></div><div><b>10.62%</b><span>of Rangpur with strong mitigation capacity</span></div></div>'+
+'<div class="sum"><h2>Abstract</h2><p>Floods, cyclones, landslides, droughts and earthquakes can take lives, destroy homes and crops, and set livelihoods back for years, and in coastal Bangladesh several can hit the same community. My work looks at where these hazards may strike, who is exposed and how vulnerable they are, with one aim: to solve problems as they unfold, by predicting natural events, estimating the damage and loss they are likely to cause, and feeding that into early warning. I bring satellite, terrain, hydro-climatic and socio-economic data into GIS, build factor layers and a hazard inventory, and model susceptibility with machine learning or spatial MCDM, combining hazard, vulnerability, exposure and mitigation capacity through the Analytic Hierarchy Process (AHP). In coastal Kalapara, 16.08% of the area fell in the very high and 34.03% in the high multi-hazard risk class, concentrated in the south and southwest. In Rangpur Division, a 21-criteria seismic model placed 21.43% of the area at very high risk, while only 10.62% showed strong mitigation capacity. Such maps show planners what to protect, where to build and where to send help first, and the same models can be updated as new rainfall, tide or satellite data arrive.</p></div>'+
+'<h2>Read the research</h2><ul><li><a href="https://doi.org/10.1080/19475705.2026.2729590" target="_blank" rel="noopener">Multi-hazard risk mapping, coastal Bangladesh (2026)</a></li><li><a href="https://link.springer.com/article/10.1007/s41324-025-00643-y" target="_blank" rel="noopener">Seismic risk mapping, Rangpur Division (2025)</a></li></ul>'},
+"geoai":{t:"GeoAI & Machine Learning",role:"Research theme report",
+imgs:[["GeoAI & Machine Learning_1.jfif","GeoAI & Machine Learning"],["GeoAI & Machine Learning_2.jfif","GeoAI & Machine Learning"],["GeoAI & Machine Learning_3.jfif","GeoAI & Machine Learning"],["GeoAI & Machine Learning_4.jfif","GeoAI & Machine Learning"],["GeoAI & Machine Learning_5.jfif","GeoAI & Machine Learning"],["GeoAI & Machine Learning_6.jfif","GeoAI & Machine Learning"]],
+h:'<div class="sum"><h2>Abstract</h2><p>A flooded village, a shrinking wetland and a failing aquifer rarely have one cause. Dozens of factors push at once, far too many to weigh by eye. I teach machine learning and deep learning models to read satellite, terrain, climate and field data together and to answer practical questions: which places may flood next, how fast a wetland is changing, where groundwater is under stress, which roads may be cut during a cyclone. My workflow prepares data in GIS and Google Earth Engine, screens the conditioning factors, trains ensemble learners such as XGBoost, ANN-based land-use projection and hybrid deep learning models, and checks accuracy before the prediction maps are made. It has been applied in Feni, Chanda Beel, Jashore and the Sunamganj haor, and I am now pushing it towards near real-time prediction, so that results can support warning and evacuation while there is still time to act.</p></div>'+
+'<h2>Read the research</h2><ul><li><a href="https://doi.org/10.1080/19475705.2026.2717863" target="_blank" rel="noopener">Flood susceptibility mapping, Feni District (2026)</a></li><li><a href="https://doi.org/10.1016/j.nexres.2026.101556" target="_blank" rel="noopener">Wetland change and livelihoods, Chanda Beel</a></li></ul>'},
+"climate":{t:"Climate Resilience",role:"Research theme report",
+imgs:[["Climate Resilience_1.png","Climate Resilience"],["Climate Resilience_2.jfif","Climate Resilience"],["Climate Resilience_3.jfif","Climate Resilience"],["Climate Resilience_4.jfif","Climate Resilience"],["Climate Resilience_5.jfif","Climate Resilience"]],
+h:'<div class="sum"><h2>Abstract</h2><p>For many families in coastal and wetland Bangladesh, climate change is not a forecast. It is this year\'s harvest, this season\'s drinking water and, for some, the reason to leave home. I ask who can cope and who cannot, and I map the answer so that support reaches the right places first. In Kalapara Upazila, an AHP-based geospatial assessment ranked climate change adaptive capacity from weighted physical, social and economic indicators, and was presented at IWTACC-2025 at the Asian Institute of Technology, Bangkok. In Chanda Beel, multi-date satellite images and machine learning classifiers tracked wetland change and linked it to livelihoods. In the Sundarbans region, as a research assistant at OKUP, I supported spatial analysis and vulnerability mapping of climate-induced migration and modern slavery. The goal is practical: to show which communities need adaptation support, and why.</p></div>'+
+'<h2>Read the research</h2><ul><li><a href="https://doi.org/10.1016/j.nexres.2026.101556" target="_blank" rel="noopener">Wetland change and livelihoods, Chanda Beel</a></li><li><a href="https://doi.org/10.1080/19475705.2026.2729590" target="_blank" rel="noopener">Multi-hazard risk mapping, coastal Bangladesh (2026)</a></li></ul>'},
+"hydro":{t:"Hydrological Modeling",role:"Research theme report",
+imgs:[["Hydrological Modeling_1.jfif","Hydrological Modeling"],["Hydrological Modeling_2.jfif","Hydrological Modeling"],["Hydrological Modeling_3.jfif","Hydrological Modeling"],["Hydrological Modeling_4.jfif","Hydrological Modeling"]],
+h:'<div class="stats"><div><b>14</b><span>spatial criteria per model</span></div><div><b>79.90%</b><span>AUC with AHP</span></div><div><b>77.80%</b><span>AUC with Fuzzy AHP</span></div><div><b>71.50%</b><span>AUC with Fuzzy Logic</span></div></div>'+
+'<div class="sum"><h2>Abstract</h2><p>In northeastern Bangladesh a flash flood can wipe out a harvest within days, and there is rarely a gauge nearby to warn anyone. To find the most reliable way of mapping this risk where data are scarce, my co-authors and I compared three approaches in Sunamganj using 14 spatial criteria: AHP, Fuzzy AHP and Fuzzy Logic. Tested with ROC curves, AHP performed best with an AUC of 79.90%, followed by Fuzzy AHP (77.80%) and Fuzzy Logic (71.50%), and the southern and northeastern parts, including Sunamganj Sadar, stood out as high risk. Beyond mapping, I study river basin morphometry, including the transboundary Feni and Little Feni basins, and use HEC-RAS to understand how water moves, drains and floods, in support of early warning and drainage planning.</p></div>'+
+'<h2>Read the research</h2><ul><li><a href="https://link.springer.com/article/10.1007/s41748-025-00942-2" target="_blank" rel="noopener">Flash flood risk mapping, northeastern Bangladesh (2025)</a></li></ul>'},
+"urban":{t:"Urbanization & Its Impacts",role:"Research theme report",gen:1,
+imgs:[["JnU_conf_1.jpg",JC],["JnU_conf_2.jpg",JC],["JnU_conf_3.jpg",JC],["JnU_conf_4.jpg",JC],["JnU_conf_5.jpg",JC],["JnU_conf_6.jpg",JC],["JnU_conf_7.jpg",JC],["JnU_conf_8.jpg",JC],["JnU_conf_9.jpg",JC]],
+h:'<div class="sum"><h2>Abstract</h2><p>Walk through Dhaka and the change is easy to feel: ponds and open land replaced by concrete, streets and rooftops that stay hot after dark, and crowded homes with little relief. I study how built-up growth and shrinking water bodies raise land surface temperature (LST), strengthen the urban heat island (UHI) and make everyday living uncomfortable, especially in crowded settlements. I map built-up area and water bodies from multi-temporal satellite imagery, retrieve LST, compute UHI and thermal comfort indices, and then forecast future thermal risk with hybrid deep learning. The work was presented at ICLESSD-2025 at Jagannath University, and its aim is simple: to give planners evidence to protect water and green space before they are lost.</p></div>'},
+"p1":{t:"Mouza and Plot-Based Digital Cadastral Mapping and Land Zoning Project",role:"GIS Analyst, Institute of Water Modelling (IWM)",
+imgs:[["Land_1.jpg","Land zoning project view"],["Land_2.jpg","Land zoning project view"],["Land__3.jpg","Land zoning project view"],["Land__4.jpg","Land zoning project view"],["Land__5.jpg","Land zoning project view"],["Land__6.jpg","Land zoning project view"]],
+h:'<div class="sum"><h2>Project Summary</h2><p>Land information at mouza and plot level is the basis for deciding how land should be used. This national project carries out digital cadastral mapping and land zoning at that level, and is available through a public web portal. It aims to support planned, zone-based land use across Bangladesh, make plot-level information easier to access, help protect farmland, wetlands and forests from unplanned conversion, and give development planning a shared spatial basis.</p><p><strong>Acknowledgments:</strong> This project is funded by the Ministry of Land, Government of Bangladesh, through the Institute of Water Modelling (IWM), where I worked as a GIS Analyst.</p></div>',link:"https://map.land.gov.bd/",proj:1},
+"p2":{t:"Integrated Drainage Infrastructure Planning for Groundwater Recharge and Stormwater Management in Pirojpur Pourashava",role:"Freelancer, Urban Development Directorate (UDD) project",
+imgs:[["Pirojpur_Integrated_Drainage_and_Urban_Features.jpg","Integrated drainage and urban features"],["Pirojpur_Road_Network_Map.jpg","Road network"],["Pirojpur_Road_and_Roadside_Drainage.jpg","Roads and roadside drainage"],["Pirojpur_Drainage_Pits_Waterbody_Boundary.jpg","Drainage pits and waterbody boundaries"]],
+h:'<div class="sum"><h2>Project Summary</h2><p>This project treats rainwater as a resource: carry away the excess safely and keep as much as possible to refill groundwater. To plan drainage for Pirojpur Pourashava, the road network, roadside drainage, drainage pits and waterbody boundaries were mapped and then combined with urban features into one integrated picture.</p><p>If implemented, water held in pits and ponds can soak in and help recharge groundwater, and retained pond water can serve household, garden and firefighting needs in dry months. The plan can also reduce monsoon waterlogging and stagnant water that breeds mosquitoes, extend road life, guide drainage budgets and help protect waterbodies from filling and encroachment.</p><p><strong>Acknowledgments:</strong> This project is funded by the Government of Bangladesh through the Urban Development Directorate (UDD). I contributed as a freelancer.</p></div>',link:"",proj:1},
+"ta":{t:"Terrain Analysis",role:"Spatial analysis project",
+imgs:[["Task1_Map_final_TA.png","Terrain map"],["Task2_Aspect_TA.png","Aspect"],["Task2_Slope_Aspect_map_TA.png","Slope and aspect"],["Task2_Slope_histogram_TA.png","Slope histogram"],["Task3_Histograms_per_zone_TA.png","Histograms per zone"],["Figure_06_Zones_and_Mean_Slope_TA.png","Zones and mean slope"]],
+h:'<div class="sum"><h2>Project Summary</h2><p>The shape of the land affects where water flows, where soil erodes and where it is safe to build. This study describes the terrain through slope and aspect, and compares how slope differs between zones. Its outputs are slope and aspect maps, slope histograms and a zone-wise mean slope figure. Results like these can inform site selection, erosion and landslide screening, and drainage planning.</p><p><strong>Acknowledgments:</strong> This was an unpaid project.</p></div>',link:"",proj:1,doc:"MSA_Terrain_Analysis-v2.docx"},
+"na":{t:"Network Analysis",role:"Spatial analysis project",
+imgs:[["Task_01_NA.jpg","Task 1"],["Task_02_Map_NA.jpg","Task 2 map"],["Task_03_NA.jpg","Task 3"],["Task_04_NA.jpg","Task 4"]],
+h:'<div class="sum"><h2>Project Summary</h2><p>Networks decide how easily people and services can reach one another. This GIS study analyses connectivity and movement across a network, presented through a sequence of task maps and results. Network analysis of this kind can support route planning, service coverage and emergency response.</p><p><strong>Acknowledgments:</strong> This was an unpaid project.</p></div>',link:"",proj:1,doc:"MSA_Network_Analysis.docx"}
+};
+var K=["p1","p2","ta","na"],T=["flood","geoai","climate","hydro","urban"];
+/* Generated schematics (illustrative, not measured data) */
+function sv(w,h,l,b){return '<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+l+'" style="width:100%;height:auto;display:block;border-radius:12px;font:12px sans-serif">'+b+'</svg>'}
+function gUhi(){return sv(640,250,"Urban heat island profile",'<rect width="640" height="250" fill="#f4f8fc"/><path d="M20 150C90 148 130 135 190 100S300 40 350 45S450 100 500 135S580 150 620 148" fill="none" stroke="#d9480f" stroke-width="4"/><g fill="#2f9e44"><circle cx="50" cy="195" r="18"/><circle cx="85" cy="200" r="14"/></g><g fill="#495a70"><rect x="220" y="170" width="35" height="45"/><rect x="262" y="135" width="40" height="80"/><rect x="310" y="110" width="45" height="105"/><rect x="362" y="145" width="35" height="70"/><rect x="405" y="175" width="35" height="40"/></g><rect x="510" y="208" width="100" height="10" fill="#1c7ed6"/><path d="M0 218H640" stroke="#333"/><text x="30" y="238">Green area</text><text x="285" y="238">Dense built-up</text><text x="530" y="238">Water body</text><text x="360" y="32" fill="#d9480f">Surface temperature</text>')}
+function gSet(){var b='<rect width="300" height="200" fill="#e8edf3"/>',c=["#b5651d","#9c6b43","#7b8794","#a0522d","#8a7f72"],x,y,k;for(y=0;y<7;y++)for(x=0;x<10;x++){k=(x*7+y*13)%5;b+='<rect x="'+(8+x*29)+'" y="'+(10+y*27)+'" width="24" height="'+(20+k%3)+'" fill="'+c[k]+'"/>'}b+='<circle cx="262" cy="178" r="9" fill="#2f9e44"/>';return sv(300,200,"Crowded settlement schematic",b)}
+function gLst(){var b='',x,y,d,t;for(y=0;y<8;y++)for(x=0;x<12;x++){d=Math.hypot(x-6.5,y-3.5);t=Math.max(0,Math.min(1,1.15-d/6.5+((x*5+y*3)%4)*.04));if(x>=1&&x<=3&&y>=5)t=.05;b+='<rect x="'+x*25+'" y="'+y*21+'" width="25" height="21" fill="hsl('+Math.round(210-t*210)+',75%,55%)"/>'}b+='<defs><linearGradient id="lg"><stop offset="0" stop-color="hsl(210,75%,55%)"/><stop offset=".5" stop-color="hsl(105,75%,55%)"/><stop offset="1" stop-color="hsl(0,75%,55%)"/></linearGradient></defs><rect x="0" y="176" width="300" height="8" fill="url(#lg)"/><text x="0" y="198" fill="#334155">Cooler</text><text x="300" y="198" text-anchor="end" fill="#334155">Hotter</text>';return sv(300,200,"Land surface temperature map schematic",b)}
+function gWat(){var b='<rect width="300" height="200" fill="#fff"/>',r=[38,25,12],l=["Earlier","Later","Forecast"],i,x,y;for(i=0;i<3;i++){var ox=i*100+5;b+='<rect x="'+ox+'" y="8" width="90" height="150" rx="6" fill="#9aa5b1"/>';for(x=0;x<4;x++)for(y=0;y<7;y++)b+='<rect x="'+(ox+6+x*21)+'" y="'+(14+y*20)+'" width="15" height="13" fill="#6b7785"/>';b+='<ellipse cx="'+(ox+45)+'" cy="83" rx="'+r[i]+'" ry="'+Math.round(r[i]*1.5)+'" fill="#1c7ed6"/><text x="'+(ox+45)+'" y="176" text-anchor="middle" fill="#334155">'+l[i]+'</text>'}return sv(300,190,"Water body shrinkage schematic",b)}
+function fg(s,c){return '<figure>'+s+'<figcaption>'+c+'</figcaption></figure>'}
+function genFigs(){var n=" Schematic (illustrative, not measured data).";return '<h2>Schematics</h2><div class="gen">'+fg(gUhi(),"How built-up areas trap more heat than green and water areas."+n)+fg(gSet(),"Crowded settlement: tightly packed roofs, narrow lanes, little shade."+n)+fg(gLst(),"Land surface temperature peaks where built-up density is highest."+n)+fg(gWat(),"Water body shrinkage as built-up area expands."+n)+'</div>'}
+var box=document.getElementById("reader"),art=document.getElementById("art"),rp=document.getElementById("rprog"),depth=0,last;
+function fig(x){return '<figure><img loading="lazy" src="'+encodeURI(x[0])+'" alt="'+x[1]+'"><figcaption>Figure: '+x[1]+'. © Mehedi Hasan</figcaption></figure>'}
 function show(){
  var m=location.hash.match(/^#(read|paper)-(\w+)$/),r=m&&R[m[2]];
  box.classList.toggle("open",!!r);document.body.style.overflow=r?"hidden":"";
@@ -864,14 +914,22 @@ function show(){
   return}
  var own=r.proj?" © Mehedi Hasan":"",rest=r.imgs.slice(1),caps=rest.map(function(x){return x[1]}).filter(function(c,i,a){return a.indexOf(c)===i});
  var h='<h1>'+r.t+'</h1><p class="role">'+r.role+'</p><figure><img src="'+encodeURI(r.imgs[0][0])+'" alt="'+r.imgs[0][1]+'"><figcaption>Figure: '+r.imgs[0][1]+'.'+own+'</figcaption></figure>'+r.h;
- if(rest.length)h+='<figure><div class="duo2">'+rest.map(function(x){return'<img src="'+encodeURI(x[0])+'" alt="'+x[1]+'">'}).join("")+'</div><figcaption>Figure: '+caps.join("; ")+'.'+own+'</figcaption></figure>';
+ if(r.gen)h+=genFigs();
+ if(rest.length)h+='<figure><div class="duo2">'+rest.map(function(x){return '<img loading="lazy" src="'+encodeURI(x[0])+'" alt="'+x[1]+'">'}).join("")+'</div><figcaption>Figure: '+caps.join("; ")+'.'+own+'</figcaption></figure>';
  if(r.proj){var i=K.indexOf(k);
   h+='<div class="act2">'+(r.link?'<a href="'+r.link+'" target="_blank" rel="noopener">Project view</a>':'<span>Project view: Upcoming…</span>')+(r.doc?'<a href="#paper-'+k+'">Read full paper</a>':'')+'</div><div class="rnav"><a href="#read-'+K[(i+3)%4]+'">Previous project</a><a href="#read-'+K[(i+1)%4]+'">Next project</a></div>'}
- art.innerHTML=h;
+ else{var j=T.indexOf(k);
+  h+='<div class="rnav"><a href="#read-'+T[(j+T.length-1)%T.length]+'">Previous theme</a><a href="#read-'+T[(j+1)%T.length]+'">Next theme</a></div>'}
+ art.innerHTML=h;rp.style.transform="scaleX(0)";
 }
 function close(){if(depth){var d=depth;depth=0;history.go(-d)}else{history.replaceState(null,"",location.pathname+location.search);show()}}
-document.querySelectorAll("[data-r]").forEach(function(c){c.addEventListener("click",function(){last=c.querySelector(".more");depth=1;location.hash="read-"+c.getAttribute("data-r")})});
+document.querySelectorAll("[data-r]").forEach(function(c){
+ function open(){last=c;depth=1;location.hash="read-"+c.getAttribute("data-r")}
+ c.addEventListener("click",open);
+ c.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target===c){e.preventDefault();open()}});
+});
 art.addEventListener("click",function(e){var a=e.target.closest("a");if(a&&/^#(read|paper)-/.test(a.getAttribute("href"))&&depth)depth++});
+box.addEventListener("scroll",function(){var mx=box.scrollHeight-box.clientHeight;rp.style.transform="scaleX("+(mx>0?box.scrollTop/mx:0)+")"},{passive:true});
 document.getElementById("rclose").addEventListener("click",close);
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&box.classList.contains("open"))close()});
 window.addEventListener("hashchange",show);show();
