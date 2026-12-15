@@ -391,11 +391,11 @@ html{scroll-behavior:auto}
 .hi{position:fixed;left:14px;bottom:14px;z-index:140;display:flex;align-items:flex-end;gap:10px;max-width:calc(100vw - 28px);pointer-events:none}
 .hi[hidden]{display:none}
 .hi>*{pointer-events:auto}
-.hav{flex:none;width:130px;cursor:pointer;animation:hiJump 1.3s var(--ease) .4s backwards}
+.hav{flex:none;width:150px;cursor:pointer;animation:hiJump 1.3s var(--ease) .4s backwards}
 .hav svg,.hav img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 12px rgba(15,23,42,.3))}
-.harm{transform-box:view-box;transform-origin:118px 128px;animation:hiWave .55s ease-in-out 1.6s 8 alternate}
+.harm{transform-box:view-box;transform-origin:146px 180px;animation:hiWave .55s ease-in-out 1.6s 8 alternate}
 .hav:hover .harm{animation:hiHover .45s ease-in-out infinite alternate}
-.hbub{position:relative;width:350px;max-height:calc(100vh - 110px);overflow-y:auto;margin-bottom:34px;padding:18px 20px 16px;background:rgba(255,255,255,.97);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:20px 20px 20px 4px;box-shadow:0 22px 44px -20px rgba(15,23,42,.55);animation:hiPop .6s var(--ease) 1.5s backwards}
+.hbub{position:relative;width:350px;max-height:calc(100vh - 110px);overflow-y:auto;margin-bottom:34px;padding:18px 20px 16px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:20px 20px 20px 4px;box-shadow:0 22px 44px -20px rgba(15,23,42,.55);animation:hiPop .6s var(--ease) 1.5s backwards}
 .hbub h3{font-size:17px;margin:0 26px 8px 0;line-height:1.35}
 .hbub p{font-size:13px;line-height:1.6;margin-bottom:8px}
 .hbub p b{color:var(--ink)}
@@ -406,10 +406,15 @@ html{scroll-behavior:auto}
 .hx{position:absolute;top:8px;right:10px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--mut)}
 .hsay{border:1px solid rgba(23,105,170,.45);background:#fff;color:var(--acc2);border-radius:999px;padding:5px 14px;font:600 12px Inter,system-ui,sans-serif;cursor:pointer}
 @keyframes hiJump{0%{opacity:0;transform:translateY(140px)}35%{opacity:1;transform:translateY(-46px)}55%{transform:translateY(0)}70%{transform:translateY(-20px)}85%{transform:translateY(0)}92%{transform:translateY(-6px)}100%{transform:none}}
-@keyframes hiWave{from{transform:rotate(-12deg)}to{transform:rotate(22deg)}}
-@keyframes hiHover{from{transform:rotate(-12deg)}to{transform:rotate(22deg)}}
+@keyframes hiWave{from{transform:rotate(-8deg)}to{transform:rotate(9deg)}}
+@keyframes hiHover{from{transform:rotate(-8deg)}to{transform:rotate(9deg)}}
+.heye{transform-box:fill-box;transform-origin:center;animation:hiBlink 4s infinite}
+@keyframes hiBlink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.hi{transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.hi.out{opacity:0;transform:translateY(30px);pointer-events:none}
+.hi.out>*{pointer-events:none}
 @keyframes hiPop{from{opacity:0;transform:translateY(16px) scale(.85)}to{opacity:1;transform:none}}
-@media(max-width:600px){.hi{left:8px;bottom:8px;flex-direction:column-reverse;align-items:flex-start;gap:4px}.hav{width:86px}.hbub{width:min(330px,calc(100vw - 16px));max-height:calc(100vh - 190px);margin:0;padding:14px 16px 12px}}
+@media(max-width:600px){.hi{left:8px;bottom:8px;flex-direction:column-reverse;align-items:flex-start;gap:4px}.hav{width:100px}.hbub{width:min(330px,calc(100vw - 16px));max-height:calc(100vh - 210px);margin:0;padding:14px 16px 12px}}
 </style>
 </head>
 <body>
@@ -965,17 +970,27 @@ window.addEventListener("hashchange",show);show();
 </script>
 <div class="hi" id="hi" role="dialog" aria-label="Welcome message" hidden>
 <div class="hav" id="hav" title="Hello!">
-<svg viewBox="0 0 160 200" aria-hidden="true">
-<path d="M28 198c0-46 22-72 52-72s52 26 52 72z" fill="#1769aa"/>
-<path d="M66 128h28l-14 22z" fill="#fff"/>
-<rect x="69" y="104" width="22" height="26" rx="9" fill="#d99f76"/>
-<ellipse cx="45" cy="73" rx="7" ry="10" fill="#e3ad83"/><ellipse cx="115" cy="73" rx="7" ry="10" fill="#e3ad83"/>
-<ellipse cx="80" cy="70" rx="35" ry="42" fill="#eab892"/>
-<path d="M44 70C36 30 60 16 86 19c24 1 38 20 30 51-4-17-8-24-13-28-16 9-38 9-49 2-5 7-8 14-10 26z" fill="#1f2937"/>
-<circle cx="66" cy="71" r="4" fill="#111827"/><circle cx="94" cy="71" r="4" fill="#111827"/>
-<path d="M58 61q8-5 16 0M86 61q8-5 16 0" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
-<path d="M65 90q15 15 30 0z" fill="#fff" stroke="#8a3b2e" stroke-width="2.5" stroke-linejoin="round"/>
-<g class="harm"><path d="M114 148Q142 138 142 98" fill="none" stroke="#1769aa" stroke-width="18" stroke-linecap="round"/><circle cx="142" cy="84" r="12" fill="#eab892"/><path d="M134 82l-5-15M140 76l-1-18M146 76l4-17M151 82l8-12" stroke="#eab892" stroke-width="5.5" stroke-linecap="round"/></g>
+<svg viewBox="0 0 190 220" aria-hidden="true">
+<defs><linearGradient id="hjk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24476f"/><stop offset="1" stop-color="#0f2440"/></linearGradient><linearGradient id="hsk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3c6a0"/><stop offset="1" stop-color="#dfa47a"/></linearGradient></defs>
+<path d="M22 220c0-42 18-65 46-72l20-7 22 7c29 7 48 30 48 72z" fill="url(#hjk)"/>
+<path d="M68 148l20-8 22 8-21 58z" fill="#fff"/>
+<path d="M76 122h26v23q-13 13-26 0z" fill="#d99b72"/>
+<path d="M76 141l13 11-12 12-9-16zM102 141l-13 11 12 12 9-16z" fill="#e8eef6"/>
+<path d="M85 154h8l3 8-4 5 4 31-7 9-7-9 4-31-4-5z" fill="#1769aa"/>
+<path d="M68 148l-12 5 8 16-7 5 32 40zM110 148l12 5-8 16 7 5-32 40z" fill="#1b3a61" stroke="#3b628f" stroke-width="1"/>
+<circle cx="89" cy="216" r="3" fill="#7cc0f0"/>
+<ellipse cx="53" cy="86" rx="7" ry="10" fill="url(#hsk)"/><ellipse cx="125" cy="86" rx="7" ry="10" fill="url(#hsk)"/>
+<path d="M55 68c0-26 15-40 34-40s34 14 34 40v20c0 25-19 44-34 44s-34-19-34-44z" fill="url(#hsk)"/>
+<path d="M55 94c3 24 20 39 34 39s31-15 34-39c-4 15-10 20-17 21-7-7-27-7-34 0-7-1-13-6-17-21z" fill="#3a2a25" opacity=".22"/>
+<path d="M54 82c-7-20-5-41 9-52 5-13 25-20 43-15 17 1 27 15 24 33-1 12-2 22-6 33-1-13-3-23-8-30-16 3-35 1-48-8-8 8-13 22-14 39z" fill="#18202e"/>
+<path d="M70 27c10-9 29-11 43-3-15-3-28 0-37 8z" fill="#43516b"/>
+<path d="M64 71q9-6 19-1M95 70q10-5 19 1" fill="none" stroke="#1b1f2a" stroke-width="3.6" stroke-linecap="round"/>
+<g class="heye"><ellipse cx="74" cy="83" rx="6" ry="4.6" fill="#fff"/><ellipse cx="104" cy="83" rx="6" ry="4.6" fill="#fff"/><circle cx="75" cy="83" r="3.4" fill="#2b1a12"/><circle cx="103" cy="83" r="3.4" fill="#2b1a12"/><circle cx="76.3" cy="81.6" r="1.1" fill="#fff"/><circle cx="104.3" cy="81.6" r="1.1" fill="#fff"/></g>
+<g fill="none" stroke="#243047" stroke-width="2.2" stroke-linejoin="round"><rect x="61" y="74" width="25" height="19" rx="7"/><rect x="92" y="74" width="25" height="19" rx="7"/><path d="M86 81q3-3 6 0M61 80l-8 1M117 80l8 1"/></g>
+<path d="M89 86q-1 10-5 14q4 3 9 1" fill="none" stroke="#c4845c" stroke-width="2" stroke-linecap="round"/>
+<path d="M75 109q14 4 28 0q-3 13-14 13t-14-13z" fill="#8c3b36"/><path d="M77 110q12 3 24 0q-2 5-12 5t-12-5z" fill="#fff"/>
+<g class="harm"><path d="M141 182Q166 172 164 128" fill="none" stroke="url(#hjk)" stroke-width="22" stroke-linecap="round"/><path d="M155 128h19" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<g stroke="#e8b08a" stroke-linecap="round" fill="none"><path d="M156 111l-7-20M162 108l-3-27M169 108l2-27M175 111l7-21" stroke-width="6.4"/><path d="M156 117q-9-2-13-11" stroke-width="7"/></g><path d="M153 108q13-7 25 1q1 16-12 18q-13 0-13-19z" fill="#e8b08a"/></g>
 </svg>
 </div>
 <div class="hbub">
@@ -1003,14 +1018,16 @@ box.hidden=false;
 var im=new Image();im.alt="";
 im.onload=function(){var a=document.getElementById("hav");a.innerHTML="";a.appendChild(im)};
 im.src="avatar.png";
-function close(){if(syn)syn.cancel();box.hidden=true}
+var timer=setTimeout(fade,15000);
+function fade(){box.classList.add("out");setTimeout(close,650)}
+function close(){clearTimeout(timer);if(syn)syn.cancel();box.hidden=true}
 document.getElementById("hx").addEventListener("click",close);
 document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
 if(!syn){say.style.display="none";return}
 say.addEventListener("click",function(){
- syn.cancel();
+ clearTimeout(timer);syn.cancel();
  var u=new SpeechSynthesisUtterance("Hello! Welcome to my e-portfolio. I am Mehedi Hasan, an M S c student and researcher in Applied Geoinformatics at the University of Salzburg, Austria. My research interests are risk assessment, including hazard, vulnerability and exposure, hydrological modeling, Geo A I and machine learning, climate resilience, and urbanization and its impacts.");
- u.lang="en-US";syn.speak(u);
+ u.lang="en-US";u.onend=function(){timer=setTimeout(fade,2000)};syn.speak(u);
 });
 })();
 </script>
