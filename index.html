@@ -402,6 +402,19 @@ html{scroll-behavior:auto}
 .pubhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:2px 4px 12px}
 .pubhead h3{margin:0;font-size:17px}
 .pubhead span{font-size:12.5px;color:var(--mut)}
+
+/* ===== PUBLISHED LIST (citation style) ===== */
+.plist{background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,243,208,.55));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.95);border-radius:18px;box-shadow:0 10px 28px -20px rgba(15,23,42,.35);padding:4px 22px}
+.pit{display:grid;grid-template-columns:58px 1fr auto;gap:6px 18px;align-items:start;padding:20px 0;border-bottom:1px solid rgba(148,163,184,.4);scroll-margin-top:96px}
+.pit:last-child{border-bottom:0}
+.pit .pno{display:flex;flex-direction:column;line-height:1.2}
+.pit .pno b{font-size:15px;font-weight:600;color:var(--mut)}
+.pit .pno span{font-size:11px;color:var(--mut)}
+.pit .cite{font-size:13.5px;line-height:1.7;color:var(--body);max-width:78ch}
+.pit .cite strong{color:var(--ink);font-weight:700}
+.pit .cite em{font-style:italic}
+.pit .go{font-size:12.5px;font-weight:600;white-space:nowrap;padding-top:2px}
+@media(max-width:760px){.pit{grid-template-columns:44px 1fr}.pit .go{grid-column:2}.plist{padding:2px 14px}}
 </style>
 </head>
 <body>
@@ -467,7 +480,7 @@ html{scroll-behavior:auto}
 </section>
 <section class="sec rv" id="themes">
 <h2>Research themes</h2>
-<p class="sub">
+<p class="sub">Five questions I keep coming back to. Open any tile for a short report.</p>
 <div class="tg">
 <div class="tile" data-r="flood" tabindex="0" role="button" aria-label="Open report: Hazard, Vulnerability and Risk"><div class="rm" data-imgs="Flood_Hazard.jpg|LS_Hazard.webp|Cyclone_Hazard.jpg|Drought_Hazard.jfif|Earthquake_Hazard.jpg"></div><div class="tx"><h4>Hazard, Vulnerability &amp; Risk</h4><p>Real-time problem solving, damage prediction and early warning for communities in harm's way.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
 <div class="tile" data-r="geoai" tabindex="0" role="button" aria-label="Open report: GeoAI and Machine Learning"><div class="rm" data-imgs="GeoAI &amp; Machine Learning_1.jfif|GeoAI &amp; Machine Learning_2.jfif|GeoAI &amp; Machine Learning_3.jfif|GeoAI &amp; Machine Learning_4.jfif|GeoAI &amp; Machine Learning_5.jfif|GeoAI &amp; Machine Learning_6.jfif"></div><div class="tx"><h4>GeoAI &amp; Machine Learning</h4><p>Teaching models to see the spatial patterns that maps alone can't show.</p><button type="button" class="more" tabindex="-1">Read report</button></div></div>
@@ -511,12 +524,12 @@ html{scroll-behavior:auto}
 <button type="button" class="pst" data-tab="published"><b data-n="18">18</b><span>Total manuscripts</span><em>Across all stages</em></button>
 </div>
 <div class="ptabs" id="ptabs" role="tablist"><span class="ptind"></span><button class="ptb on" type="button" role="tab" data-tab="published">Published <b>5</b></button><button class="ptb" type="button" role="tab" data-tab="submitted">Submitted / Under Review <b>7</b></button><button class="ptb" type="button" role="tab" data-tab="ongoing">Ongoing / Upcoming <b>6</b></button></div>
-<div class="ppanel on" id="pp-published"><div class="pubhead"><h3>Peer-reviewed journal articles</h3><span>Newest first · Taylor &amp; Francis, Elsevier, Springer Nature</span></div><div class="pubs">
-<div class="card hv pub lc" id="pub-1"><div class="yr">2026</div><div><h4>Multi-hazard risk mapping using geospatial techniques in coastal Bangladesh: implications for resilience</h4><div class="meta">Geomatics, Natural Hazards and Risk, Taylor &amp; Francis (2026)</div><a class="ln stretch" href="https://doi.org/10.1080/19475705.2026.2729590" target="_blank" rel="noopener">DOI: 10.1080/19475705.2026.2729590 ↗</a></div></div>
-<div class="card hv pub lc" id="pub-2"><div class="yr">2026</div><div><h4>Machine learning-driven flood susceptibility mapping in the coastal frontier of Feni District, Bangladesh</h4><div class="meta">Geomatics, Natural Hazards and Risk, Taylor &amp; Francis (2026)</div><a class="ln stretch" href="https://doi.org/10.1080/19475705.2026.2717863" target="_blank" rel="noopener">DOI: 10.1080/19475705.2026.2717863 ↗</a></div></div>
-<div class="card hv pub lc" id="pub-3"><div class="yr">2025</div><div><h4>Wetland change and its impacts on livelihood using machine learning algorithms in Chanda Beel, Gopalganj, Bangladesh</h4><div class="meta">Next Research, Elsevier (2025)</div><a class="ln stretch" href="https://doi.org/10.1016/j.nexres.2026.101556" target="_blank" rel="noopener">DOI: 10.1016/j.nexres.2026.101556 ↗</a></div></div>
-<div class="card hv pub lc" id="pub-4"><div class="yr">2025</div><div><h4>A Comparative Study of Spatial MCDM Techniques for Flash Flood Risk Mapping in Northeastern Bangladesh</h4><div class="meta">Earth Systems and Environment, Springer Nature (2025)</div><a class="ln stretch" href="https://link.springer.com/article/10.1007/s41748-025-00942-2" target="_blank" rel="noopener">Springer Link ↗</a></div></div>
-<div class="card hv pub lc" id="pub-5"><div class="yr">2025</div><div><h4>Mapping seismic risk in Rangpur Division, Bangladesh: An integrated geospatial approach</h4><div class="meta">Spatial Information Research, Springer Nature (2025)</div><a class="ln stretch" href="https://link.springer.com/article/10.1007/s41324-025-00643-y" target="_blank" rel="noopener">Springer Link ↗</a></div></div>
+<div class="ppanel on" id="pp-published"><div class="pubhead"><h3>Peer-reviewed journal articles</h3><span>Newest first · Taylor &amp; Francis, Elsevier, Springer Nature</span></div><div class="plist">
+<div class="pit" id="pub-1"><div class="pno"><b>5</b><span>2026</span></div><div class="cite">(2026). <strong>Multi-hazard risk mapping using geospatial techniques in coastal Bangladesh: implications for resilience.</strong> <em>Geomatics, Natural Hazards and Risk</em>.</div><a class="go" href="https://doi.org/10.1080/19475705.2026.2729590" target="_blank" rel="noopener">Read full paper ↗</a></div>
+<div class="pit" id="pub-2"><div class="pno"><b>4</b><span>2026</span></div><div class="cite">(2026). <strong>Machine learning-driven flood susceptibility mapping in the coastal frontier of Feni District, Bangladesh.</strong> <em>Geomatics, Natural Hazards and Risk</em>.</div><a class="go" href="https://doi.org/10.1080/19475705.2026.2717863" target="_blank" rel="noopener">Read full paper ↗</a></div>
+<div class="pit" id="pub-3"><div class="pno"><b>3</b><span>2025</span></div><div class="cite">(2025). <strong>Wetland change and its impacts on livelihood using machine learning algorithms in Chanda Beel, Gopalganj, Bangladesh.</strong> <em>Next Research</em>.</div><a class="go" href="https://doi.org/10.1016/j.nexres.2026.101556" target="_blank" rel="noopener">Read full paper ↗</a></div>
+<div class="pit" id="pub-4"><div class="pno"><b>2</b><span>2025</span></div><div class="cite">(2025). <strong>A Comparative Study of Spatial MCDM Techniques for Flash Flood Risk Mapping in Northeastern Bangladesh.</strong> <em>Earth Systems and Environment</em>.</div><a class="go" href="https://link.springer.com/article/10.1007/s41748-025-00942-2" target="_blank" rel="noopener">Read full paper ↗</a></div>
+<div class="pit" id="pub-5"><div class="pno"><b>1</b><span>2025</span></div><div class="cite"><strong>Hasan, M.</strong>, Hoque, M. A. A., &amp; Pradhan, B. (2025). <strong>Mapping seismic risk in Rangpur Division, Bangladesh: An integrated geospatial approach.</strong> <em>Spatial Information Research</em>.</div><a class="go" href="https://link.springer.com/article/10.1007/s41324-025-00643-y" target="_blank" rel="noopener">Read full paper ↗</a></div>
 </div></div>
 <div class="ppanel" id="pp-submitted"><div class="pubhead"><h3>Submitted / Under review</h3><span>Manuscripts currently with journals</span></div><div class="card rows">
 <div class="prow"><span class="pn">1</span><div class="pbody"><h4>Flood Susceptibility Prediction Using Machine Learning under Hydro-Climatic Change Scenarios and Land Use Dynamics in North Western Region, Bangladesh</h4><div class="meta">Journal of Environmental Management, Elsevier</div></div><span class="pill ur">Under Review</span></div>
