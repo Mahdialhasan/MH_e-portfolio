@@ -387,6 +387,21 @@ html{scroll-behavior:auto}
 .gen figure{margin:10px 0}
 @media(max-width:760px){.gen{grid-template-columns:1fr}}
 .tile:focus-visible,.pw:focus-visible{outline:3px solid #7cc0f0;outline-offset:3px}
+
+/* ===== PUBLICATION SUMMARY COUNTERS ===== */
+.pstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 20px}
+.pst{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:16px 18px;border:1px solid rgba(255,255,255,.95);border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,243,208,.7));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 10px 28px -20px rgba(15,23,42,.35);font:inherit;color:var(--body);cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.pst:nth-child(4n+2){background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(219,234,254,.8))}
+.pst:nth-child(4n+3){background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(182,238,210,.7))}
+.pst:nth-child(4n+4){background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(218,205,255,.7))}
+.pst:hover{transform:translateY(-3px);border-color:#c5d6e8;box-shadow:0 18px 38px -20px rgba(23,105,170,.45)}
+.pst b{font:700 32px/1.1 Georgia,serif;color:var(--acc2)}
+.pst span{font-size:12.5px;font-weight:600;color:var(--ink)}
+.pst em{font-style:normal;font-size:11.5px;color:var(--mut)}
+@media(max-width:760px){.pstats{grid-template-columns:repeat(2,minmax(0,1fr))}.pst b{font-size:26px}}
+.pubhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:2px 4px 12px}
+.pubhead h3{margin:0;font-size:17px}
+.pubhead span{font-size:12.5px;color:var(--mut)}
 </style>
 </head>
 <body>
@@ -489,15 +504,21 @@ html{scroll-behavior:auto}
 </section>
 <section class="sec rv" id="publications">
 <h2>Publications</h2>
+<div class="pstats">
+<button type="button" class="pst" data-tab="published"><b data-n="5">5</b><span>Published</span><em>Peer-reviewed journal articles</em></button>
+<button type="button" class="pst" data-tab="submitted"><b data-n="7">7</b><span>Submitted / Under review</span><em>Awaiting decision or revision</em></button>
+<button type="button" class="pst" data-tab="ongoing"><b data-n="6">6</b><span>Ongoing / Upcoming</span><em>Manuscripts in progress</em></button>
+<button type="button" class="pst" data-tab="published"><b data-n="18">18</b><span>Total manuscripts</span><em>Across all stages</em></button>
+</div>
 <div class="ptabs" id="ptabs" role="tablist"><span class="ptind"></span><button class="ptb on" type="button" role="tab" data-tab="published">Published <b>5</b></button><button class="ptb" type="button" role="tab" data-tab="submitted">Submitted / Under Review <b>7</b></button><button class="ptb" type="button" role="tab" data-tab="ongoing">Ongoing / Upcoming <b>6</b></button></div>
-<div class="ppanel on" id="pp-published"><div class="pubs">
+<div class="ppanel on" id="pp-published"><div class="pubhead"><h3>Peer-reviewed journal articles</h3><span>Newest first · Taylor &amp; Francis, Elsevier, Springer Nature</span></div><div class="pubs">
 <div class="card hv pub lc" id="pub-1"><div class="yr">2026</div><div><h4>Multi-hazard risk mapping using geospatial techniques in coastal Bangladesh: implications for resilience</h4><div class="meta">Geomatics, Natural Hazards and Risk, Taylor &amp; Francis (2026)</div><a class="ln stretch" href="https://doi.org/10.1080/19475705.2026.2729590" target="_blank" rel="noopener">DOI: 10.1080/19475705.2026.2729590 ↗</a></div></div>
 <div class="card hv pub lc" id="pub-2"><div class="yr">2026</div><div><h4>Machine learning-driven flood susceptibility mapping in the coastal frontier of Feni District, Bangladesh</h4><div class="meta">Geomatics, Natural Hazards and Risk, Taylor &amp; Francis (2026)</div><a class="ln stretch" href="https://doi.org/10.1080/19475705.2026.2717863" target="_blank" rel="noopener">DOI: 10.1080/19475705.2026.2717863 ↗</a></div></div>
 <div class="card hv pub lc" id="pub-3"><div class="yr">2025</div><div><h4>Wetland change and its impacts on livelihood using machine learning algorithms in Chanda Beel, Gopalganj, Bangladesh</h4><div class="meta">Next Research, Elsevier (2025)</div><a class="ln stretch" href="https://doi.org/10.1016/j.nexres.2026.101556" target="_blank" rel="noopener">DOI: 10.1016/j.nexres.2026.101556 ↗</a></div></div>
 <div class="card hv pub lc" id="pub-4"><div class="yr">2025</div><div><h4>A Comparative Study of Spatial MCDM Techniques for Flash Flood Risk Mapping in Northeastern Bangladesh</h4><div class="meta">Earth Systems and Environment, Springer Nature (2025)</div><a class="ln stretch" href="https://link.springer.com/article/10.1007/s41748-025-00942-2" target="_blank" rel="noopener">Springer Link ↗</a></div></div>
 <div class="card hv pub lc" id="pub-5"><div class="yr">2025</div><div><h4>Mapping seismic risk in Rangpur Division, Bangladesh: An integrated geospatial approach</h4><div class="meta">Spatial Information Research, Springer Nature (2025)</div><a class="ln stretch" href="https://link.springer.com/article/10.1007/s41324-025-00643-y" target="_blank" rel="noopener">Springer Link ↗</a></div></div>
 </div></div>
-<div class="ppanel" id="pp-submitted"><div class="card rows">
+<div class="ppanel" id="pp-submitted"><div class="pubhead"><h3>Submitted / Under review</h3><span>Manuscripts currently with journals</span></div><div class="card rows">
 <div class="prow"><span class="pn">1</span><div class="pbody"><h4>Flood Susceptibility Prediction Using Machine Learning under Hydro-Climatic Change Scenarios and Land Use Dynamics in North Western Region, Bangladesh</h4><div class="meta">Journal of Environmental Management, Elsevier</div></div><span class="pill ur">Under Review</span></div>
 <div class="prow"><span class="pn">2</span><div class="pbody"><h4>Forecasting Urban Thermal Comfort and Geo-Thermal Risk in Dhaka, Bangladesh Using Hybrid Deep Learning and Multi-Temporal Remote Sensing Data</h4><div class="meta">Urban Climate, Elsevier</div></div><span class="pill dp">Decision Pending</span></div>
 <div class="prow"><span class="pn">3</span><div class="pbody"><h4>Morphometric Analysis of Two Adjacent Transboundary River Basins in Southeastern Bangladesh: Feni and the Little Feni</h4><div class="meta">Journal of Hydro-environment Research, Elsevier</div></div><span class="pill dp">Decision Pending</span></div>
@@ -506,7 +527,7 @@ html{scroll-behavior:auto}
 <div class="prow"><span class="pn">6</span><div class="pbody"><h4>A Multi-Model Machine and Deep Learning Framework for Flood Risk Assessment in the Sunamganj Haor Basin, Bangladesh</h4><div class="meta">Earth Systems and Environment, Springer Nature</div></div><span class="pill ur">Under Review</span></div>
 <div class="prow"><span class="pn">7</span><div class="pbody"><h4>Understanding Vulnerability Against Lightning Hazards Using Geospatial Techniques in North-Eastern Bangladesh</h4><div class="meta">Geocarto International, Taylor &amp; Francis</div></div><span class="pill cs">1st correction submitted</span></div>
 </div></div>
-<div class="ppanel" id="pp-ongoing"><div class="card rows">
+<div class="ppanel" id="pp-ongoing"><div class="pubhead"><h3>Ongoing / Upcoming</h3><span>Manuscripts in preparation</span></div><div class="card rows">
 <div class="prow"><span class="pn">1</span><div class="pbody"><h4>Deciphering Compound Coastal Hazards and Risk Dynamics: An Integrated Machine Learning–Deep Learning Framework for Multi-Hazard Susceptibility, Vulnerability and Risk Assessment along the Central Coast of Bangladesh</h4></div><span class="pill og">Ongoing</span></div>
 <div class="prow"><span class="pn">2</span><div class="pbody"><h4>Unravelling Multi-Hazard Complexity and Coastal Risk Patterns: A GeoAI-Driven Framework for Hazard Susceptibility, Socio-Environmental Vulnerability and Integrated Risk Assessment along the Eastern Coast of Bangladesh</h4></div><span class="pill og">Ongoing</span></div>
 <div class="prow"><span class="pn">3</span><div class="pbody"><h4>Spatio-Temporal Analysis of Atmospheric Cloud Water Storage and Rainfall Prediction over Bangladesh Using Remote Sensing, Geospatial Analytics, and Machine Learning</h4></div><span class="pill og">Ongoing</span></div>
@@ -762,6 +783,7 @@ function activateTab(name){
  moveInd();
 }
 btns.forEach(function(b){b.addEventListener("click",function(){activateTab(b.getAttribute("data-tab"))})});
+[].forEach.call(document.querySelectorAll(".pst"),function(b){b.addEventListener("click",function(){activateTab(b.getAttribute("data-tab"));tabs.scrollIntoView({behavior:"smooth",block:"center"})})});
 moveInd();window.addEventListener("resize",moveInd);window.addEventListener("load",moveInd);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(moveInd);
 function flash(el){if(!el.classList.contains("card"))return;el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");setTimeout(function(){el.classList.remove("flash")},2700)}
